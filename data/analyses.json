@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T22:25:09.752147+00:00",
+  "updatedAt": "2026-11-27T22:48:15.166506+00:00",
   "analyses": [
     {
       "sha": "df2daafeb1b2170931cf7a6eddff6de254841d9c",
@@ -14,7 +14,7 @@
         },
         {
           "key": "d3d12",
-          "label": "Direct3D 12 runtime",
+          "label": "Graphics runtime",
           "explanation": "Potential effect on graphics runtime compatibility and startup."
         },
         {
@@ -37,13 +37,13 @@
       "categories": [
         {
           "key": "d3d12",
-          "label": "Direct3D 12 runtime",
+          "label": "Graphics runtime",
           "explanation": "Potential effect on graphics runtime compatibility and startup."
         },
         {
           "key": "build",
           "label": "Build & launch",
-          "explanation": "Potential effect on build, linking or launch behavior."
+          "explanation": "Potential effect on compilation, linking or launch behavior."
         }
       ],
       "fpsImpact": "unknown",
@@ -60,7 +60,7 @@
       "categories": [
         {
           "key": "d3d12",
-          "label": "Direct3D 12 runtime",
+          "label": "Graphics runtime",
           "explanation": "Potential effect on graphics runtime compatibility and startup."
         }
       ],
@@ -83,7 +83,7 @@
         },
         {
           "key": "d3d12",
-          "label": "Direct3D 12 runtime",
+          "label": "Graphics runtime",
           "explanation": "Potential effect on graphics runtime compatibility and startup."
         },
         {
@@ -183,7 +183,7 @@
         },
         {
           "key": "d3d12",
-          "label": "Direct3D 12 runtime",
+          "label": "Graphics runtime",
           "explanation": "Potential effect on graphics runtime compatibility and startup."
         },
         {
@@ -194,7 +194,7 @@
         {
           "key": "build",
           "label": "Build & launch",
-          "explanation": "Potential effect on build, linking or launch behavior."
+          "explanation": "Potential effect on compilation, linking or launch behavior."
         }
       ],
       "fpsImpact": "unknown",
