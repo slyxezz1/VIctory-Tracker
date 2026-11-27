@@ -25,6 +25,8 @@ jobs:
       - name: Fetch and classify upstream commits
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
         run: python scripts/monitor.py
       - name: Commit refreshed data
         run: |

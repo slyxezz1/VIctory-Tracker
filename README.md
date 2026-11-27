@@ -11,7 +11,7 @@ A bilingual, static GitHub Pages dashboard for tracking public VIctory-NVIDIA co
 - Rule-based commit classification: shaders, memory, descriptors, DLSS/FSR/frame generation, D3D12/runtime, stability and build tooling.
 - Explicit separation between measured benchmark results and qualitative potential impact.
 - Local benchmark entry and version comparison.
-- No paid AI, no API key, no account, no telemetry.
+- Hybrid intelligence: deterministic rules for every commit, Gemini AI only for selected graphics/memory/stability commits.
 
 ## Deploy to GitHub Pages
 
@@ -53,7 +53,7 @@ GitHub Actions needs **Settings → Actions → General → Workflow permissions
 
 ## Important limitations
 
-- Commit classifications are deterministic heuristics, not an AI code review.
+- Rule classifications are deterministic heuristics. Gemini is an optional second opinion for selected commits; it can still be wrong and does not replace code review or testing.
 - A file name or commit message is not proof of an FPS gain. The UI never fabricates FPS estimates.
 - Real FPS comparisons require comparable user-submitted benchmarks: same PC, game scene, settings, driver and measurement method.
 - Browser profiles and locally entered benchmarks stay in that browser. They are not uploaded.
@@ -67,6 +67,7 @@ GitHub Actions needs **Settings → Actions → General → Workflow permissions
 - `data/analyses.json`: rule-based analysis for commits.
 - `data/versions.json`: detected release tags.
 - `data/benchmarks.json`: public benchmark dataset (starts empty).
+- `data/ai-analyses.json`: cached AI analyses keyed by commit SHA; no API key is stored here.
 
 ## License
 
