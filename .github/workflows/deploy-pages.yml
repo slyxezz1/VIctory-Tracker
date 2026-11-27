@@ -30,6 +30,10 @@ jobs:
           node-version: 20
       - name: Install
         run: npm install
+      - name: Copy feed JSON into Pages public directory
+        run: |
+          mkdir -p public/data
+          cp data/*.json public/data/
       - name: Build
         run: npm run build
       - name: Upload Pages artifact
