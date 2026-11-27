@@ -106,7 +106,7 @@ Return concise bilingual French and English fields. Explain only effects support
     analysis["model"] = GEMINI_MODEL
     analysis["generatedAt"] = datetime.now(timezone.utc).isoformat()
     analysis["source"] = "Gemini API"
-    analysis["fpsClaim"] = "Not measured — benchmark required"
+    analysis["fpsClaim"] = "Not measured â€” benchmark required"
     return analysis
 
 def write(name, obj):
@@ -164,12 +164,21 @@ def main():
                 used_today += 1
                 print(f"Gemini analysis saved for {candidate['sha'][:7]}.")
             except urllib.error.HTTPError as exc:
-                # Do not print exception text: provider URLs may contain the API key.
-                print(f"Gemini HTTP {exc.code}; analysis deferred. Rules-only feed remains available.")
+                print(f"Gemini HTTP {exc.code}; analysis deferred.")
                 if exc.code in (401, 403, 429):
                     break
-            except (urllib.error.URLError, TimeoutError, KeyError, ValueError, json.JSONDecodeError):
-                print(f"Gemini request/response failed for {candidate['sha'][:7]}; analysis deferred.")
+            except urllib.error.URLError as exc:
+                print(f"Gemini network error: {type(exc.reason).__name__}; analysis deferred.")
+            except TimeoutError:
+                print("Gemini timeout after 60 seconds; analysis deferred.")
+            except KeyError as exc:
+                print(f"Gemini response missing field: {exc}; analysis deferred.")
+            except json.JSONDecodeError as exc:
+                print(f"Gemini invalid JSON: line {exc.lineno}, column {exc.colno}; analysis deferred.")
+            except ValueError as exc:
+                print(f"Gemini value error: {type(exc).__name__}; analysis deferred.")
+            except Exception as exc:
+                print(f"Gemini unexpected error: {type(exc).__name__}; analysis deferred.")
     else:
         print("Gemini disabled: GEMINI_API_KEY secret is not configured. Rules-only mode remains active.")
 
@@ -193,3 +202,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
