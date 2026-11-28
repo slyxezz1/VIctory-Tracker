@@ -1,163 +1,17 @@
 {
   "repository": "trustno1-coder/VIctory-NVIDIA",
-  "updatedAt": "2026-11-28T14:09:06.813632+00:00",
+  "updatedAt": "2026-11-28T21:43:59.442406+00:00",
   "commits": [
     {
-      "sha": "63b902fe1720a5188ee79d94a88c8de0470f6349",
-      "shortSha": "63b902f",
-      "message": "Series S picture row in F1 down to 540p, memory stack on by default",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/63b902fe1720a5188ee79d94a88c8de0470f6349",
+      "sha": "d4b5d51702db615bd0aec74a35b042f60ba4cf62",
+      "shortSha": "d4b5d51",
+      "message": "A bot that turns [tags] in titles into labels",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d4b5d51702db615bd0aec74a35b042f60ba4cf62",
       "author": "trustno1-coder",
-      "date": "2026-11-28T03:51:18Z",
+      "date": "2026-11-28T21:34:59Z",
       "files": [
-        "apps/victory/src/play.rs",
-        "crates/victory-gpu/src/host/menu.rs",
-        "scripts/play-foxhound.ps1"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "memory",
-            "label": "Memory management",
-            "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "8fc22547c81a0ae6e2e9d0669f776854016fb8a1",
-      "shortSha": "8fc2254",
-      "message": "Frames shown as soon as presented, underwater shader back, warm-up restart only with frame generation",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8fc22547c81a0ae6e2e9d0669f776854016fb8a1",
-      "author": "trustno1-coder",
-      "date": "2026-11-28T02:44:17Z",
-      "files": [
-        "apps/victory/src/play.rs",
-        "crates/victory-gpu/src/host.rs",
-        "crates/victory-gpu/src/host/menu.rs",
-        "crates/victory-shader/src/emit/mod.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "shaders",
-            "label": "Shaders & translation",
-            "explanation": "Potential effect on shader compilation, translation or execution."
-          },
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "b4e1b082457428c9c3df0ae698a2180f85095a9d",
-      "shortSha": "b4e1b08",
-      "message": "Frame generation made ready only when asked for (--framegen-ready, -FrameGenReady) (#544)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/b4e1b082457428c9c3df0ae698a2180f85095a9d",
-      "author": "fromrivertothesea",
-      "date": "2026-11-28T02:44:17Z",
-      "files": [
-        "README.md",
-        "apps/victory/src/play.rs",
-        "scripts/play-foxhound.ps1"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "9b712a6ab2f4de6f5fc0f30396821029a2ac15ef",
-      "shortSha": "9b712a6",
-      "message": "CI green again: clippy clean in both builds, budget tests follow VICTORY_INDIRECT_REST",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/9b712a6ab2f4de6f5fc0f30396821029a2ac15ef",
-      "author": "Togicx",
-      "date": "2026-11-27T22:10:24Z",
-      "files": [
-        "apps/victory/src/main.rs",
-        "apps/victory/src/play.rs",
-        "apps/victory/src/warm.rs",
-        "crates/victory-formats/src/texture.rs",
-        "crates/victory-gpu/src/book.rs",
-        "crates/victory-gpu/src/copystat.rs",
-        "crates/victory-gpu/src/descriptor/host.rs",
-        "crates/victory-gpu/src/draw.rs",
-        "crates/victory-gpu/src/host.rs",
-        "crates/victory-gpu/src/host/send.rs",
-        "crates/victory-gpu/src/indirect.rs",
-        "crates/victory-gpu/src/land.rs",
-        "crates/victory-gpu/src/land/tests.rs",
-        "crates/victory-gpu/src/list/thin.rs",
-        "crates/victory-gpu/src/pipeline/known.rs",
-        "crates/victory-gpu/src/port.rs",
-        "crates/victory-gpu/src/queue.rs",
-        "crates/victory-gpu/src/replay/play.rs",
-        "crates/victory-gpu/src/replay/play/diverge.rs",
-        "crates/victory-gpu/src/replay/play/merge.rs",
-        "crates/victory-gpu/src/replay/play/pixel.rs",
-        "crates/victory-gpu/src/resource.rs",
-        "crates/victory-gpu/src/shadow.rs",
-        "crates/victory-gpu/src/streamline.rs",
-        "crates/victory-gpu/src/texture.rs",
-        "crates/victory-gpu/src/titlewrite/decode.rs",
-        "crates/victory-gpu/src/watch.rs",
-        "crates/victory-hle/src/modules/dsp/convolve.rs",
-        "crates/victory-hle/src/modules/dstorage.rs",
-        "crates/victory-hle/src/modules/xmem.rs",
-        "crates/victory-loader/src/write_sites.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          },
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "800dada3370c4a0e67cf33a05c81f00a89f12849",
-      "shortSha": "800dada",
-      "message": "docs: what was learned on an RTX 5080, with and without the title's ray tracing",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/800dada3370c4a0e67cf33a05c81f00a89f12849",
-      "author": "Rafa7046",
-      "date": "2026-11-28T00:29:40Z",
-      "files": [
-        "docs/findings.md"
+        ".github/workflows/title-labels.yml",
+        "README.md"
       ],
       "analysis": {
         "categories": [
@@ -175,21 +29,54 @@
       }
     },
     {
-      "sha": "f37703e54dad44147bdfae1ed116fb9161963fd6",
-      "shortSha": "f37703e",
-      "message": "Identify the failing operation in the D3D12 host startup warning (PR #439)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f37703e54dad44147bdfae1ed116fb9161963fd6",
-      "author": "ghptc",
-      "date": "2026-11-28T01:30:03Z",
+      "sha": "d4599073159082b0eba33c711ab25e2977ef3458",
+      "shortSha": "d459907",
+      "message": "Issue forms, a pull request template, and claims before work starts (#1528)",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d4599073159082b0eba33c711ab25e2977ef3458",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T21:32:00Z",
       "files": [
-        "crates/victory-gpu/src/host.rs"
+        ".github/ISSUE_TEMPLATE/1-crash.yml",
+        ".github/ISSUE_TEMPLATE/2-graphics.yml",
+        ".github/ISSUE_TEMPLATE/3-performance.yml",
+        ".github/ISSUE_TEMPLATE/4-feature.yml",
+        ".github/ISSUE_TEMPLATE/5-report.yml",
+        ".github/ISSUE_TEMPLATE/config.yml",
+        ".github/pull_request_template.md",
+        ".github/workflows/needs-logs.yml",
+        "README.md"
       ],
       "analysis": {
         "categories": [
           {
-            "key": "d3d12",
-            "label": "Graphics runtime",
-            "explanation": "Potential effect on graphics runtime compatibility and startup."
+            "key": "stability",
+            "label": "Stability",
+            "explanation": "May address a crash, synchronization issue or other failure."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "review",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "77df871e53f3cb6d1a0a85ec2930983f44141944",
+      "shortSha": "77df871",
+      "message": "README: ask for labels on issues and pull requests",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/77df871e53f3cb6d1a0a85ec2930983f44141944",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T21:02:56Z",
+      "files": [
+        "README.md"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
           }
         ],
         "fpsImpact": "unknown",
@@ -200,15 +87,39 @@
       }
     },
     {
-      "sha": "feb90adeb11c9be0cd842c923463b7afbe2e5a30",
-      "shortSha": "feb90ad",
-      "message": "fix(shader): prioritize zero operands in division fixup",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/feb90adeb11c9be0cd842c923463b7afbe2e5a30",
-      "author": "nawnie",
-      "date": "2026-11-27T21:18:25Z",
+      "sha": "923e38cc8c92cd1c42090076382138538f2bb487",
+      "shortSha": "923e38c",
+      "message": "Tests: a pending compute pipeline is made at once under #243's compute wait",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/923e38cc8c92cd1c42090076382138538f2bb487",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:25:18Z",
       "files": [
-        "crates/victory-shader/src/emit/lower.rs",
-        "crates/victory-shader/src/emit/mod.rs"
+        "crates/victory-gpu/src/pipeline/make.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "7c81ea6d146f77c20edc949f62f27828d970274f",
+      "shortSha": "7c81ea6",
+      "message": "Tests: the wave64 test of #560 kept whole after main's",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7c81ea6d146f77c20edc949f62f27828d970274f",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:18:57Z",
+      "files": [
+        "crates/victory-shader/src/emit/wave64_tests.rs"
       ],
       "analysis": {
         "categories": [
@@ -216,6 +127,215 @@
             "key": "shaders",
             "label": "Shaders & translation",
             "explanation": "Potential effect on shader compilation, translation or execution."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "a9b73c6bbd7c3df8c6d8b07bcc6aeb4248146fdf",
+      "shortSha": "a9b73c6",
+      "message": "Shaders: one scrub_nan (#428 brought its own beside main's)",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/a9b73c6bbd7c3df8c6d8b07bcc6aeb4248146fdf",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:17:49Z",
+      "files": [
+        "crates/victory-shader/src/emit/lower.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "shaders",
+            "label": "Shaders & translation",
+            "explanation": "Potential effect on shader compilation, translation or execution."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "4f7ba21d72691c36242af49d06629402c4805970",
+      "shortSha": "4f7ba21",
+      "message": "Merge pull request #428",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4f7ba21d72691c36242af49d06629402c4805970",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:16:58Z",
+      "files": [
+        "apps/victory/src/translate.rs",
+        "crates/victory-gpu/src/capture.rs",
+        "crates/victory-gpu/src/draw.rs",
+        "crates/victory-gpu/src/shader_cache.rs",
+        "crates/victory-gpu/src/streamline.rs",
+        "crates/victory-shader/src/emit/lower.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "shaders",
+            "label": "Shaders & translation",
+            "explanation": "Potential effect on shader compilation, translation or execution."
+          },
+          {
+            "key": "upscaling",
+            "label": "Upscaling & frame generation",
+            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "41d9f625de62bcfa571fb4c3767a79cca59f6ca3",
+      "shortSha": "41d9f62",
+      "message": "Merge pull request #560",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/41d9f625de62bcfa571fb4c3767a79cca59f6ca3",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:16:11Z",
+      "files": [
+        "crates/victory-shader/src/emit/lds_loop_tests.rs",
+        "crates/victory-shader/src/emit/mod.rs",
+        "crates/victory-shader/src/emit/wave64_tests.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "shaders",
+            "label": "Shaders & translation",
+            "explanation": "Potential effect on shader compilation, translation or execution."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "8f136ed7c91f3eca6b08164e78357b22ade8d1ae",
+      "shortSha": "8f136ed",
+      "message": "Merge pull request #534",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8f136ed7c91f3eca6b08164e78357b22ade8d1ae",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:16:10Z",
+      "files": [
+        "crates/victory-gpu/src/compose.rs",
+        "crates/victory-shader/src/emit/lower.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "shaders",
+            "label": "Shaders & translation",
+            "explanation": "Potential effect on shader compilation, translation or execution."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "0b8b6a1961dcc847a221bfcf5b5aa9a84d8ed2f4",
+      "shortSha": "0b8b6a1",
+      "message": "Host lists: a pooled upload chunk made fresh carries its GPU address",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0b8b6a1961dcc847a221bfcf5b5aa9a84d8ed2f4",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:15:40Z",
+      "files": [
+        "crates/victory-gpu/src/host.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "memory",
+            "label": "Memory management",
+            "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "1f6fa7838cf84d5b3b4dd8235c071ab551e964c0",
+      "shortSha": "1f6fa78",
+      "message": "Shaders: a volatile load is never hoisted out of a loop",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/1f6fa7838cf84d5b3b4dd8235c071ab551e964c0",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:06:57Z",
+      "files": [
+        "crates/victory-shader/src/emit/bitcode/opt.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "shaders",
+            "label": "Shaders & translation",
+            "explanation": "Potential effect on shader compilation, translation or execution."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "dea9857aa93eb1623de71bc5b2895019b803a509",
+      "shortSha": "dea9857",
+      "message": "Merge pull request #378",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/dea9857aa93eb1623de71bc5b2895019b803a509",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:14:31Z",
+      "files": [
+        "PLAY_FACES_FIX.cmd",
+        "apps/victory/src/play.rs",
+        "apps/victory/src/translate.rs",
+        "crates/victory-gpu/src/draw.rs",
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/host/menu.rs",
+        "crates/victory-gpu/src/lib.rs",
+        "crates/victory-gpu/src/pipeline/host.rs",
+        "crates/victory-hle/src/modules/lifecycle.rs",
+        "crates/victory-shader/src/emit/bitcode.rs",
+        "crates/victory-shader/src/emit/bitcode/census.rs",
+        "crates/victory-shader/src/emit/bitcode/opt.rs",
+        "crates/victory-shader/src/emit/lower.rs",
+        "crates/victory-shader/src/emit/mod.rs",
+        "crates/victory-shader/src/emit/shader.rs",
+        "scripts/play-foxhound.ps1",
+        "scripts/play-gta6-framegen.ps1"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "shaders",
+            "label": "Shaders & translation",
+            "explanation": "Potential effect on shader compilation, translation or execution."
+          },
+          {
+            "key": "upscaling",
+            "label": "Upscaling & frame generation",
+            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
           },
           {
             "key": "stability",
@@ -231,12 +351,95 @@
       }
     },
     {
-      "sha": "ecfa1a6aaf508cc11b4091c26a0f7a171335b39a",
-      "shortSha": "ecfa1a6",
-      "message": "Pool: what the texture blocks hold, in the log every five seconds (VICTORY_POOL_STATS=1, off by default)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/ecfa1a6aaf508cc11b4091c26a0f7a171335b39a",
-      "author": "1mosce",
-      "date": "2026-11-27T17:04:40Z",
+      "sha": "075d08a5aa3087547e4b03e4249376c3e279611d",
+      "shortSha": "075d08a",
+      "message": "Merge pull request #787",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/075d08a5aa3087547e4b03e4249376c3e279611d",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:13:56Z",
+      "files": [
+        "crates/victory-gpu/src/ambient.rs",
+        "crates/victory-gpu/src/draw.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "f67a45399aea759e530045dcb6774101a9613c0c",
+      "shortSha": "f67a453",
+      "message": "Merge pull request #1392",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f67a45399aea759e530045dcb6774101a9613c0c",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:13:56Z",
+      "files": [
+        "crates/victory-gpu/src/descriptor.rs",
+        "crates/victory-gpu/src/host.rs",
+        "crates/victory-gpu/src/host/send.rs",
+        "crates/victory-gpu/src/shadow.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "descriptors",
+            "label": "GPU descriptors",
+            "explanation": "Potential effect on GPU resource binding and descriptor management."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "fa89296f758c2f2088b07af2badb05ccbceb7861",
+      "shortSha": "fa89296",
+      "message": "Merge pull request #620",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/fa89296f758c2f2088b07af2badb05ccbceb7861",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:13:55Z",
+      "files": [
+        "crates/victory-gpu/src/copystat.rs",
+        "crates/victory-gpu/src/draw.rs",
+        "crates/victory-gpu/src/list.rs",
+        "crates/victory-gpu/src/list/thin.rs",
+        "crates/victory-gpu/src/pipeline.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "d06e62a17c986fee73decbaebe62770d87025c41",
+      "shortSha": "d06e62a",
+      "message": "Pool: #999's is_pooled beside main's reclaim key, under one name",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d06e62a17c986fee73decbaebe62770d87025c41",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:13:45Z",
       "files": [
         "crates/victory-gpu/src/pool.rs"
       ],
@@ -256,120 +459,15 @@
       }
     },
     {
-      "sha": "9c768170748fca47ea2a2e31fd707d49f972a5ec",
-      "shortSha": "9c76817",
-      "message": "Replay: preserve global synchronization, float UAV clears and initial residency",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/9c768170748fca47ea2a2e31fd707d49f972a5ec",
-      "author": "txmazing",
-      "date": "2026-11-28T00:54:14Z",
+      "sha": "20c79c6fa3b3628e68656e1c3c777c0e5ecb3fa8",
+      "shortSha": "20c79c6",
+      "message": "Merge pull request #1179",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/20c79c6fa3b3628e68656e1c3c777c0e5ecb3fa8",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:13:44Z",
       "files": [
-        "crates/victory-gpu/src/replay/edit.rs",
-        "crates/victory-gpu/src/replay/play.rs",
-        "crates/victory-gpu/src/replay/play/diverge.rs",
-        "crates/victory-gpu/src/replay/play/look.rs",
-        "crates/victory-gpu/src/replay/record.rs",
-        "crates/victory-gpu/src/replay/wire.rs",
-        "crates/victory-gpu/tests/replay.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "e68f48a75e5230880645e5c7bf4ae16cf41f443a",
-      "shortSha": "e68f48a",
-      "message": "Input: the stand-in pad reads its letter keys by their place, not their letter",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e68f48a75e5230880645e5c7bf4ae16cf41f443a",
-      "author": "Mericas77",
-      "date": "2026-11-27T22:08:15Z",
-      "files": [
-        "crates/victory-hle/src/modules/gameinput.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "5b6955c8b3a853e47a67cce4593469d93d0ec5b4",
-      "shortSha": "5b6955c",
-      "message": "Reject multisampled block-compressed texture layouts",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/5b6955c8b3a853e47a67cce4593469d93d0ec5b4",
-      "author": "Damokles2",
-      "date": "2026-11-27T21:31:35Z",
-      "files": [
-        "crates/victory-formats/src/texture.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "879558a3a759b26c4682d0da6637c5544c1b1413",
-      "shortSha": "879558a",
-      "message": "HLE: a save version that cannot be removed does not fail the container",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/879558a3a759b26c4682d0da6637c5544c1b1413",
-      "author": "fxceless",
-      "date": "2026-11-27T20:09:51Z",
-      "files": [
-        "crates/victory-hle/src/modules/xgamesave.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "d8b258a455e50035369e934b597131c00881bceb",
-      "shortSha": "d8b258a",
-      "message": "GPU: a view moved to the first level with tiles keeps its minimum level",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d8b258a455e50035369e934b597131c00881bceb",
-      "author": "fxceless",
-      "date": "2026-11-27T19:43:13Z",
-      "files": [
-        "crates/victory-gpu/src/tiles.rs"
+        "crates/victory-gpu/src/descriptor/host.rs",
+        "crates/victory-gpu/src/resource.rs"
       ],
       "analysis": {
         "categories": [
@@ -387,14 +485,64 @@
       }
     },
     {
-      "sha": "1d3b4143abea2a3835cb55b4b657d1f0f5e8da9b",
-      "shortSha": "1d3b414",
-      "message": "GPU: a split submission's lists give their descriptor tables' slots back (#1320)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/1d3b4143abea2a3835cb55b4b657d1f0f5e8da9b",
-      "author": "CwWwWwW",
-      "date": "2026-11-27T19:42:44Z",
+      "sha": "b544b4346cb5562ec529b418a1bcc7cb6c0efcde",
+      "shortSha": "b544b43",
+      "message": "Merge pull request #1160",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/b544b4346cb5562ec529b418a1bcc7cb6c0efcde",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:13:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "18f7c8bbe382a05b438c0997e6e6f6f6dc7c54a6",
+      "shortSha": "18f7c8b",
+      "message": "Merge pull request #1125",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/18f7c8bbe382a05b438c0997e6e6f6f6dc7c54a6",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:13:44Z",
       "files": [
-        "crates/victory-gpu/src/queue.rs"
+        "crates/victory-gpu/src/pipeline/make.rs"
+      ],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "f485bb9270db86a93093ca7e98c5e36e59d0a8f1",
+      "shortSha": "f485bb9",
+      "message": "Merge pull request #1145",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f485bb9270db86a93093ca7e98c5e36e59d0a8f1",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:13:43Z",
+      "files": [
+        "crates/victory-gpu/src/descriptor.rs",
+        "crates/victory-gpu/src/descriptor/host.rs",
+        "crates/victory-gpu/src/sampled.rs"
       ],
       "analysis": {
         "categories": [
@@ -412,193 +560,12 @@
       }
     },
     {
-      "sha": "2cffd2dfbae99a959c14db9a3c1e25e2d879c6e7",
-      "shortSha": "2cffd2d",
-      "message": "fix(gpu): fence asynchronous timestamp slot reuse",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/2cffd2dfbae99a959c14db9a3c1e25e2d879c6e7",
-      "author": "krofty",
-      "date": "2026-11-27T18:47:05Z",
-      "files": [
-        "crates/victory-gpu/src/host.rs",
-        "crates/victory-gpu/src/host/spans.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "c1d81790a3a27775a16685184c074fe2f6caff1c",
-      "shortSha": "c1d8179",
-      "message": "Shaders: take a mask's lane bit by console lane in halves mode",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/c1d81790a3a27775a16685184c074fe2f6caff1c",
-      "author": "Caasares",
-      "date": "2026-11-27T18:14:50Z",
-      "files": [
-        "crates/victory-shader/src/emit/lower.rs",
-        "crates/victory-shader/src/emit/wave64_tests.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "shaders",
-            "label": "Shaders & translation",
-            "explanation": "Potential effect on shader compilation, translation or execution."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "202d2853a9934ef799327c2290de0559a8056e18",
-      "shortSha": "202d285",
-      "message": "fix(loader): prepare no longer overflows on RVAs past 4 GiB",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/202d2853a9934ef799327c2290de0559a8056e18",
-      "author": "Caasares",
-      "date": "2026-11-27T17:53:11Z",
-      "files": [
-        "crates/victory-loader/src/prepare.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "4902d456806f5e65b79ad8022c53f0d6429559b1",
-      "shortSha": "4902d45",
-      "message": "hle: pending_with completes the call it began, not the block's",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4902d456806f5e65b79ad8022c53f0d6429559b1",
-      "author": "Caasares",
-      "date": "2026-11-27T17:48:44Z",
-      "files": [
-        "crates/victory-hle/src/modules/xasync.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "108a897113512a5a3fea87cd63ef77e1e86aaaa1",
-      "shortSha": "108a897",
-      "message": "XMem: physical page numbers freed are given out again before they pass the title's 21 bits",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/108a897113512a5a3fea87cd63ef77e1e86aaaa1",
-      "author": "illuminatedfellow",
-      "date": "2026-11-27T15:01:00Z",
-      "files": [
-        "crates/victory-hle/src/modules/xmem.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "3f054e46778d4348b312f9aef02c4772f15007d0",
-      "shortSha": "3f054e4",
-      "message": "fix(gpu): present to the title's window, not a pseudoconsole's 0x0 window",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/3f054e46778d4348b312f9aef02c4772f15007d0",
-      "author": "JRamos1993",
-      "date": "2026-11-27T14:23:19Z",
-      "files": [
-        "crates/victory-gpu/src/host.rs",
-        "crates/victory-hle/src/modules/lifecycle.rs"
-      ],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "74d6f2408bd9f0a6b99fb72b6583623f95e7e5d9",
-      "shortSha": "74d6f24",
-      "message": "fix(gpu): pin the texture a placed view aliases while the copy uses it",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/74d6f2408bd9f0a6b99fb72b6583623f95e7e5d9",
-      "author": "CuteBooty",
-      "date": "2026-11-27T06:10:20Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "8e9f11d618534e5d9deac73488fb0ccdf5b5c75d",
-      "shortSha": "8e9f11d",
-      "message": "Up-copy check: what is known of copies that are gone is let go",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8e9f11d618534e5d9deac73488fb0ccdf5b5c75d",
-      "author": "DiosET3RN0",
-      "date": "2026-11-27T18:16:16Z",
+      "sha": "670594842712f97d3d2448f9cb6ab6763467e10e",
+      "shortSha": "6705948",
+      "message": "Merge pull request #1074",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/670594842712f97d3d2448f9cb6ab6763467e10e",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:11:35Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -616,12 +583,12 @@
       }
     },
     {
-      "sha": "ed81cb9ee09d65a6192540f999b8aacd303365a4",
-      "shortSha": "ed81cb9",
-      "message": "play: keep VICTORY_HOME and VICTORY_ADAPTER through prepare (#472)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/ed81cb9ee09d65a6192540f999b8aacd303365a4",
-      "author": "victory-contributor",
-      "date": "2026-11-27T23:41:57Z",
+      "sha": "ad000575cfbd66ca11d76504c00e7faffe35e8a2",
+      "shortSha": "ad00057",
+      "message": "Merge pull request #999",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/ad000575cfbd66ca11d76504c00e7faffe35e8a2",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:11:35Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -639,12 +606,12 @@
       }
     },
     {
-      "sha": "9fed8976afae12af511fe15f82a41b6b0955d948",
-      "shortSha": "9fed897",
-      "message": "Frame meter: log the frame times' spread (median, p95, p99, longest, frames over 50/100 ms)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/9fed8976afae12af511fe15f82a41b6b0955d948",
-      "author": "bentsignal",
-      "date": "2026-11-27T17:18:51Z",
+      "sha": "4fd96c18efc7ee1792d59988e329815ea9186b25",
+      "shortSha": "4fd96c1",
+      "message": "Merge pull request #932",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4fd96c18efc7ee1792d59988e329815ea9186b25",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:11:34Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -662,648 +629,12 @@
       }
     },
     {
-      "sha": "cda2be62455b0c889eb05d4214f4fe677690615f",
-      "shortSha": "cda2be6",
-      "message": "HLE: a module name that fits clears the last error",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/cda2be62455b0c889eb05d4214f4fe677690615f",
-      "author": "Maraco91",
-      "date": "2026-11-27T20:09:22Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "4f5ae578c848469f64a0fded6bf38c65dce65ae6",
-      "shortSha": "4f5ae57",
-      "message": "GPU: a panicking pipeline build is refused and its worker carries on",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4f5ae578c848469f64a0fded6bf38c65dce65ae6",
-      "author": "fxceless",
-      "date": "2026-11-27T20:08:32Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "e205498c64dcfce1c9a8628931ae03750339de75",
-      "shortSha": "e205498",
-      "message": "GPU: a background fence wait reports what went wrong instead of carrying on",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e205498c64dcfce1c9a8628931ae03750339de75",
-      "author": "DexNom",
-      "date": "2026-11-27T20:04:19Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "78e99b92c4d0d23be224bcb1de42a57a1f53478b",
-      "shortSha": "78e99b9",
-      "message": "GPU: a parallel compare's first cut saturates at its span's start",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/78e99b92c4d0d23be224bcb1de42a57a1f53478b",
-      "author": "Sinan Mutlu",
-      "date": "2026-11-27T20:03:17Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "ee69dc0e1ddde264330d61731483a50ffe27684b",
-      "shortSha": "ee69dc0",
-      "message": "Config: refuse a data_dir equal to or inside the cache_dir (#38, #42)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/ee69dc0e1ddde264330d61731483a50ffe27684b",
-      "author": "LouisRiverstone",
-      "date": "2026-11-27T19:42:44Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "aa7dd70250336517b6da61ecf3317ca4714fb0fe",
-      "shortSha": "aa7dd70",
-      "message": "warm-up: no restart unless the mark went down",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/aa7dd70250336517b6da61ecf3317ca4714fb0fe",
-      "author": "Cannnabis",
-      "date": "2026-11-27T19:48:39Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "de4c8af4748b0c810280f1ad3f73c40637e10b25",
-      "shortSha": "de4c8af",
-      "message": "Clarify DLSS frame generation availability",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/de4c8af4748b0c810280f1ad3f73c40637e10b25",
-      "author": "noelmom",
-      "date": "2026-11-27T23:19:53Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "c12c4959a5eb6bbc0dc5a61ece7cbf49f1661406",
-      "shortSha": "c12c495",
-      "message": "Tidy-ups: replay event, timeline after end, VICTORY_WATCH, validator status",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/c12c4959a5eb6bbc0dc5a61ece7cbf49f1661406",
-      "author": "illuminatedfellow",
-      "date": "2026-11-27T15:01:19Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "0dd34bdbe64dca12e2769af657594b4365ec55a6",
-      "shortSha": "0dd34bd",
-      "message": "Formats: map console texture formats 189-191",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0dd34bdbe64dca12e2769af657594b4365ec55a6",
-      "author": "uiliannn",
-      "date": "2026-11-27T19:44:11Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "5732b3df3cb9654632ecece110dc999e9667ba70",
-      "shortSha": "5732b3d",
-      "message": "translate: skip known non-shader asset packs in precompile",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/5732b3df3cb9654632ecece110dc999e9667ba70",
-      "author": "ZBZD-p",
-      "date": "2026-11-27T18:57:12Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "shaders",
-            "label": "Shaders & translation",
-            "explanation": "Potential effect on shader compilation, translation or execution."
-          },
-          {
-            "key": "build",
-            "label": "Build & launch",
-            "explanation": "Potential effect on compilation, linking or launch behavior."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "761de52baf876fc4c29ad73432f60f0a5e8ac9df",
-      "shortSha": "761de52",
-      "message": "preload: --jobs / VICTORY_PRELOAD_JOBS to leave the rest of the PC free",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/761de52baf876fc4c29ad73432f60f0a5e8ac9df",
-      "author": "fromrivertothesea",
-      "date": "2026-11-27T20:50:09Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "4e533e79ee1abfa3dd5296418ac94b38d4891daa",
-      "shortSha": "4e533e7",
-      "message": "Shaders: VICTORY_WAVE_WHY=1 tells a translation's LDS past the host's 32 KiB",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4e533e79ee1abfa3dd5296418ac94b38d4891daa",
-      "author": "fromrivertothesea",
-      "date": "2026-11-27T21:44:06Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "shaders",
-            "label": "Shaders & translation",
-            "explanation": "Potential effect on shader compilation, translation or execution."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "a12e0ae2541320f8fe96a09e7fdfe7aea5a4e3ba",
-      "shortSha": "a12e0ae",
-      "message": "ir::build: a scalar code past the registers is not an index past unspill's table",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/a12e0ae2541320f8fe96a09e7fdfe7aea5a4e3ba",
-      "author": "illuminatedfellow",
-      "date": "2026-11-27T15:01:00Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "261078d78cb4993341e5bf9855962e374803ae1b",
-      "shortSha": "261078d",
-      "message": "Fix native D3D12 runtime version assertion on Windows 10",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/261078d78cb4993341e5bf9855962e374803ae1b",
-      "author": "flavor1337",
-      "date": "2026-11-28T00:25:15Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "d3d12",
-            "label": "Graphics runtime",
-            "explanation": "Potential effect on graphics runtime compatibility and startup."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "5986a64dd766702cc3dea146ad29bf5e4331c196",
-      "shortSha": "5986a64",
-      "message": "F1 menu: switches for THIN, JOIN PARTS and ASYNC SUBMIT (heads missing with THIN on an RTX 5080)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/5986a64dd766702cc3dea146ad29bf5e4331c196",
-      "author": "yeedgrthfgv",
-      "date": "2026-11-27T15:45:03Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "5ed66db74f6d5c634a105f65f7803e61455f2db9",
-      "shortSha": "5ed66db",
-      "message": "victory warm: pipelines left out or refused are not written down as done",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/5ed66db74f6d5c634a105f65f7803e61455f2db9",
-      "author": "Yorivel",
-      "date": "2026-11-27T17:51:06Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "17c07bd8eb9cb41b6e285a86d324bd47a7ce7bc7",
-      "shortSha": "17c07bd",
-      "message": "book: the address a device loss names can be any u64",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/17c07bd8eb9cb41b6e285a86d324bd47a7ce7bc7",
-      "author": "Cannnabis",
-      "date": "2026-11-27T19:39:47Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "0745a5de729e8a607d3bf14811c48b92b70bdc55",
-      "shortSha": "0745a5d",
-      "message": "fix(shader): retain scalar bounds with vector loads",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0745a5de729e8a607d3bf14811c48b92b70bdc55",
-      "author": "krofty",
-      "date": "2026-11-27T19:06:52Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "shaders",
-            "label": "Shaders & translation",
-            "explanation": "Potential effect on shader compilation, translation or execution."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "d937776989392ce907a4639bf05dc2037b924d75",
-      "shortSha": "d937776",
-      "message": "fix: pass a null pointer on an empty blob for proton compatibility",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d937776989392ce907a4639bf05dc2037b924d75",
-      "author": "corp-0",
-      "date": "2026-11-27T20:53:27Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "36fd13df5e2e72a23d1c3e1021c8cbe972d00619",
-      "shortSha": "36fd13d",
-      "message": "Docs: demonstrate typed native DLSS frame generation",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/36fd13df5e2e72a23d1c3e1021c8cbe972d00619",
-      "author": "AwkGrep256",
-      "date": "2026-11-27T16:56:57Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "27d2d733820eb95204ed591139255213b1fbc765",
-      "shortSha": "27d2d73",
-      "message": "Docs: show how native frame generation would reuse Streamline",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/27d2d733820eb95204ed591139255213b1fbc765",
-      "author": "AwkGrep256",
-      "date": "2026-11-27T16:50:09Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "6d3ac7087364f62a5d320a6a4460c21bd87bcbfa",
-      "shortSha": "6d3ac70",
-      "message": "Docs: propose native Graphics controls alongside F1",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/6d3ac7087364f62a5d320a6a4460c21bd87bcbfa",
-      "author": "AwkGrep256",
-      "date": "2026-11-27T16:41:19Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "7abed99c7c3ce551e009a25efd7aaf03a424a656",
-      "shortSha": "7abed99",
-      "message": "docs: what was learned on an RTX 5070 Ti Laptop, and five things that did not move the frame",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7abed99c7c3ce551e009a25efd7aaf03a424a656",
-      "author": "superboynick",
-      "date": "2026-11-27T23:15:36Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "73ce91d16d36e35d9548f8bcccfff0b41e57b702",
-      "shortSha": "73ce91d",
-      "message": "Docs: building on Linux and first runs under Proton",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/73ce91d16d36e35d9548f8bcccfff0b41e57b702",
-      "author": "robzombie91",
-      "date": "2026-11-27T17:27:58Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "1db4ceac3a0df4d272536c34f5ceef9ce981696c",
-      "shortSha": "1db4cea",
-      "message": "docs: record DLSS comparison under synchronous recording",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/1db4ceac3a0df4d272536c34f5ceef9ce981696c",
-      "author": "mattiolocoding",
-      "date": "2026-11-27T17:32:37Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "7448ece334b4c80ab5f0487762464996ae2290ad",
-      "shortSha": "7448ece",
-      "message": "docs: capture eight-gigabyte rendering comparisons",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7448ece334b4c80ab5f0487762464996ae2290ad",
-      "author": "mattiolocoding",
-      "date": "2026-11-27T17:29:42Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "19cc6f0c21a364f2345cc379ce3f4296ec118616",
-      "shortSha": "19cc6f0",
-      "message": "docs: record post-reboot load and separate rendering limits",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/19cc6f0c21a364f2345cc379ce3f4296ec118616",
-      "author": "mattiolocoding",
-      "date": "2026-11-27T17:17:12Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "f8eab8b01f28a57c826ecf36006d1432371f0b07",
-      "shortSha": "f8eab8b",
-      "message": "docs: diagnose Windows memory exhaustion during world loading",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f8eab8b01f28a57c826ecf36006d1432371f0b07",
-      "author": "mattiolocoding",
-      "date": "2026-11-27T17:08:29Z",
+      "sha": "fb798971fede3e1eeb4bc052658d3b589a64c4ff",
+      "shortSha": "fb79897",
+      "message": "Pool: the upload and shared buffers of #991 taken with #816's take_from",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/fb798971fede3e1eeb4bc052658d3b589a64c4ff",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:11:04Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -1321,40 +652,12 @@
       }
     },
     {
-      "sha": "805c77f65ca16d41f2c7b33c829c6cd29b2ce126",
-      "shortSha": "805c77f",
-      "message": "README: the D3D12 folder version fix is in v2026.11.27.6, not .4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/805c77f65ca16d41f2c7b33c829c6cd29b2ce126",
-      "author": "Mericas77",
-      "date": "2026-11-27T21:17:18Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "d3d12",
-            "label": "Graphics runtime",
-            "explanation": "Potential effect on graphics runtime compatibility and startup."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "a4d05e7fd0af904130809c334a6008d62c24db6a",
-      "shortSha": "a4d05e7",
-      "message": "Credits: mikan123pro tested save sharing with their save (discussion #520)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/a4d05e7fd0af904130809c334a6008d62c24db6a",
-      "author": "mikan123pro",
-      "date": "2026-11-28T00:57:50Z",
+      "sha": "f2784d61ad37e3b810ac042f5349d196f13822ef",
+      "shortSha": "f2784d6",
+      "message": "Merge pull request #1400",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f2784d61ad37e3b810ac042f5349d196f13822ef",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:53Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -1372,12 +675,12 @@
       }
     },
     {
-      "sha": "9a7cd87aa32a0cb065962848333888835f011b67",
-      "shortSha": "9a7cd87",
-      "message": "Credits: DueTonight tested save sharing with their save (discussion #520)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/9a7cd87aa32a0cb065962848333888835f011b67",
-      "author": "DueTonight",
-      "date": "2026-11-28T00:57:49Z",
+      "sha": "f8b86d394e9685d65adc581c5f93baa78787193c",
+      "shortSha": "f8b86d3",
+      "message": "Merge pull request #1299",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f8b86d394e9685d65adc581c5f93baa78787193c",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:52Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -1395,198 +698,12 @@
       }
     },
     {
-      "sha": "c1cbdc9d11a041c7fb2e86ca1ec792a769b14802",
-      "shortSha": "c1cbdc9",
-      "message": "Save sharing in the F1 menu, restarts keep their options, DLSS fixes, monitor's card",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/c1cbdc9d11a041c7fb2e86ca1ec792a769b14802",
+      "sha": "b2a0f996bf96c3f2c3dd6e10194d3a9b34265100",
+      "shortSha": "b2a0f99",
+      "message": "Merge pull request #1264",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/b2a0f996bf96c3f2c3dd6e10194d3a9b34265100",
       "author": "trustno1-coder",
-      "date": "2026-11-28T00:56:19Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "64d4931b3dd90305134512b805fc98f04119fb6e",
-      "shortSha": "64d4931",
-      "message": "Water light on, PS4 pads, F1 menu saves at once, long-session memory, memory switches",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/64d4931b3dd90305134512b805fc98f04119fb6e",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T23:03:27Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "memory",
-            "label": "Memory management",
-            "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "df2daafeb1b2170931cf7a6eddff6de254841d9c",
-      "shortSha": "df2daaf",
-      "message": "Launch fixes: VILauncher Agility hash, FSR 3 frame gen needs DLSS, Windows 10 runtime; ask for logs",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/df2daafeb1b2170931cf7a6eddff6de254841d9c",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T21:31:15Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          },
-          {
-            "key": "d3d12",
-            "label": "Graphics runtime",
-            "explanation": "Potential effect on graphics runtime compatibility and startup."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "0f0ada19095979e2192d1b5a98bb5297cf4d53ea",
-      "shortSha": "0f0ada1",
-      "message": "Load d3d12.dll on first use so the D3D12SDKVersion set in main is the one Windows reads",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0f0ada19095979e2192d1b5a98bb5297cf4d53ea",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T20:53:32Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "d3d12",
-            "label": "Graphics runtime",
-            "explanation": "Potential effect on graphics runtime compatibility and startup."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "f3534e6b09f113e369c3ade2a13ff3d711ce0cf1",
-      "shortSha": "f3534e6",
-      "message": "Without a D3D12 folder, ask for Windows' own Direct3D 12 (0x887E0003 on Windows 10 and older Windows 11)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f3534e6b09f113e369c3ade2a13ff3d711ce0cf1",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T20:21:55Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "d3d12",
-            "label": "Graphics runtime",
-            "explanation": "Potential effect on graphics runtime compatibility and startup."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "e69e39c55b92f71a40ea3eadaa3439678df4e721",
-      "shortSha": "e69e39c",
-      "message": "Crash fixes: upload room reserved at the start, D3D12 folder of any version, VICTORY_HOME",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e69e39c55b92f71a40ea3eadaa3439678df4e721",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T20:07:42Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "memory",
-            "label": "Memory management",
-            "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-          },
-          {
-            "key": "d3d12",
-            "label": "Graphics runtime",
-            "explanation": "Potential effect on graphics runtime compatibility and startup."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "c5f7528bbf645d410a325a754f55538d6c416572",
-      "shortSha": "c5f7528",
-      "message": "Merge PR #88: no arena storm when the low range is full; reserve the arenas' room at the start",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/c5f7528bbf645d410a325a754f55538d6c416572",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T19:45:55Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "memory",
-            "label": "Memory management",
-            "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "be2e203c7651b0310708b828e21e840cb0177db1",
-      "shortSha": "be2e203",
-      "message": "Merge PR #77: audio DSP mono convolutions (phone calls, TVs, reverb)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/be2e203c7651b0310708b828e21e840cb0177db1",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T19:45:26Z",
+      "date": "2026-11-28T19:09:51Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -1604,160 +721,12 @@
       }
     },
     {
-      "sha": "502f54ce84444e0e1bb8c33c2139b1186cb5c120",
-      "shortSha": "502f54c",
-      "message": "Merge PR #58: placed views ignore padding words (views leak, confetti on faces)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/502f54ce84444e0e1bb8c33c2139b1186cb5c120",
+      "sha": "0445761b77d333da85d44c8747796f9e694a17b1",
+      "shortSha": "0445761",
+      "message": "Merge pull request #1259",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0445761b77d333da85d44c8747796f9e694a17b1",
       "author": "trustno1-coder",
-      "date": "2026-11-27T19:45:07Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "0cef07e9d766df48f0e95f13ce3bbbe2290fe9d3",
-      "shortSha": "0cef07e",
-      "message": "MFG Unlocker as an F1 option: downloaded and loaded at start when on",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0cef07e9d766df48f0e95f13ce3bbbe2290fe9d3",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T18:59:16Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "10862a6d87b005308ce8311709c7eaf84f66ea0c",
-      "shortSha": "10862a6",
-      "message": "Windows 10 runtime, F1 preload fix, AMD FSR download, warm-up restart, MFG Unlocker notice",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/10862a6d87b005308ce8311709c7eaf84f66ea0c",
-      "author": "trustno1-code",
-      "date": "2026-11-27T18:43:30Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          },
-          {
-            "key": "d3d12",
-            "label": "Graphics runtime",
-            "explanation": "Potential effect on graphics runtime compatibility and startup."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "ca9c75cd6d59b04a096746b313baed986608e63a",
-      "shortSha": "ca9c75c",
-      "message": "README: how to report a problem, with the play log and the crash log",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/ca9c75cd6d59b04a096746b313baed986608e63a",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T18:12:44Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "30b979ee48378305a70106ecc175f6ea0714ce06",
-      "shortSha": "30b979e",
-      "message": "Memory by address: no arena storm when the low range is full; reserve its room at the start",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/30b979ee48378305a70106ecc175f6ea0714ce06",
-      "author": "Yorivel",
-      "date": "2026-11-27T16:37:08Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "memory",
-            "label": "Memory management",
-            "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "29d8dbf7d9892ceb8bec378a9dbc3c4f2931b745",
-      "shortSha": "29d8dbf",
-      "message": "AMD FSR 3 frame generation for cards without DLSS frame generation; start notice; F1 preload",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/29d8dbf7d9892ceb8bec378a9dbc3c4f2931b745",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T17:06:36Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "eca45ac2fd7280230740992d02f8bf43bf15d3eb",
-      "shortSha": "eca45ac",
-      "message": "Audio DSP: compute mono convolutions, so TVs, phone calls and reverb are heard",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/eca45ac2fd7280230740992d02f8bf43bf15d3eb",
-      "author": "Omnicrash",
-      "date": "2026-11-27T16:50:27Z",
+      "date": "2026-11-28T19:09:51Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -1775,104 +744,12 @@
       }
     },
     {
-      "sha": "8bff6c21b9c76fbf8545ef7a577af52bb671c007",
-      "shortSha": "8bff6c2",
-      "message": "Test: placed views keep the resource description's padding words as zero",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8bff6c21b9c76fbf8545ef7a577af52bb671c007",
-      "author": "regiumlepidi",
-      "date": "2026-11-27T13:20:07Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "144aca0faa1559330eda55df69b3d75f96e2880d",
-      "shortSha": "144aca0",
-      "message": "descriptor: placed views leave out the view words their kind does not use",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/144aca0faa1559330eda55df69b3d75f96e2880d",
-      "author": "claude",
-      "date": "2026-11-26T11:40:20Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "89fd93613ceda7abdb63986287f13a2394f70c3d",
-      "shortSha": "89fd936",
-      "message": "descriptor: keep at most a million table entries of views no resource releases",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/89fd93613ceda7abdb63986287f13a2394f70c3d",
-      "author": "claude",
-      "date": "2026-11-26T11:15:03Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "4eead678b38937f2156b3e151f1e15682c518ae6",
-      "shortSha": "4eead67",
-      "message": "descriptor: placed views ignore the padding words of the resource description",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4eead678b38937f2156b3e151f1e15682c518ae6",
-      "author": "claude",
-      "date": "2026-11-26T11:19:06Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "d12eb1b23da4cad2f551a3dd49e82a87e564122a",
-      "shortSha": "d12eb1b",
-      "message": "Merge pull request #30 from regiumlepidi/pr-thread-ticket",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d12eb1b23da4cad2f551a3dd49e82a87e564122a",
+      "sha": "f221787438ca84effb9e1e963dc25d888a4a6f1f",
+      "shortSha": "f221787",
+      "message": "Merge pull request #1197",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f221787438ca84effb9e1e963dc25d888a4a6f1f",
       "author": "trustno1-coder",
-      "date": "2026-11-27T13:40:38Z",
+      "date": "2026-11-28T19:09:50Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -1890,114 +767,12 @@
       }
     },
     {
-      "sha": "959dcaf609052554e41d1188043820242437a070",
-      "shortSha": "959dcaf",
-      "message": "Merge pull request #31 from wike1701/fix/play-framegen-policy-and-hags",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/959dcaf609052554e41d1188043820242437a070",
+      "sha": "3f3ed855099d0fd98c03f662b541762d65087846",
+      "shortSha": "3f3ed85",
+      "message": "Merge pull request #1183",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/3f3ed855099d0fd98c03f662b541762d65087846",
       "author": "trustno1-coder",
-      "date": "2026-11-27T11:00:46Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "06dce657a4ec006eff371d9dec9cb5d3f3f9129c",
-      "shortSha": "06dce65",
-      "message": "Merge pull request #32 from wike1701/fix/suppress-mouse-in-f1-menu",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/06dce657a4ec006eff371d9dec9cb5d3f3f9129c",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T11:00:23Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "86a3976007102d4b936f1d657f0123b2ef8b4a32",
-      "shortSha": "86a3976",
-      "message": "fix(hle): suppress mouse motion and buttons while the F1 settings menu is open",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/86a3976007102d4b936f1d657f0123b2ef8b4a32",
-      "author": "wike1701",
-      "date": "2026-11-27T10:53:18Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "0a542c06ff94a9e0631cee382a39d940f12258ab",
-      "shortSha": "0a542c0",
-      "message": "fix(scripts): bypass PowerShell execution policy in PLAY_FRAMEGEN.cmd and fix Windows 11 HAGS check",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0a542c06ff94a9e0631cee382a39d940f12258ab",
-      "author": "wike1701",
-      "date": "2026-11-27T10:46:45Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "2dc3df1c72275a1086330ad3b7cba7f9494fe874",
-      "shortSha": "2dc3df1",
-      "message": "Test: the console threads of a 32 x 2 group are each given once (from Vice-Tay c125c0c)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/2dc3df1c72275a1086330ad3b7cba7f9494fe874",
-      "author": "regiumlepidi",
-      "date": "2026-11-27T09:41:51Z",
+      "date": "2026-11-28T19:09:50Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -2015,12 +790,1231 @@
       }
     },
     {
-      "sha": "854f57ff7a856aba3fc55540968289c2da7c4c86",
-      "shortSha": "854f57f",
-      "message": "Shaders: console lanes in groups of several host waves take their threads from a group counter (port of Vice-Tay c125c0c, fxceless #1243)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/854f57ff7a856aba3fc55540968289c2da7c4c86",
-      "author": "regiumlepidi",
-      "date": "2026-11-27T09:29:37Z",
+      "sha": "8462e8d5f1829d4dec2f35ab615e174d8eaaf8d7",
+      "shortSha": "8462e8d",
+      "message": "Merge pull request #1134",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8462e8d5f1829d4dec2f35ab615e174d8eaaf8d7",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:48Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "8dc1ed0f258122906e3464c4d8f722afe4d631c9",
+      "shortSha": "8dc1ed0",
+      "message": "Merge pull request #1122",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8dc1ed0f258122906e3464c4d8f722afe4d631c9",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:48Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "d619bb2a0cdf0ab18fb2bd4ee3420737ddabb5ed",
+      "shortSha": "d619bb2",
+      "message": "Merge pull request #1115",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d619bb2a0cdf0ab18fb2bd4ee3420737ddabb5ed",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:48Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "e362226ea783c8239b9f1343b3c7d81429541ff3",
+      "shortSha": "e362226",
+      "message": "Merge pull request #1107",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e362226ea783c8239b9f1343b3c7d81429541ff3",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:48Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "6da8e3763aeeaaaaad5f58a64c56a0edb104a1ef",
+      "shortSha": "6da8e37",
+      "message": "Merge pull request #1093",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/6da8e3763aeeaaaaad5f58a64c56a0edb104a1ef",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:47Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "facd4b0de01d33953694f04f26646c49a712ac36",
+      "shortSha": "facd4b0",
+      "message": "Merge pull request #1016",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/facd4b0de01d33953694f04f26646c49a712ac36",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:45Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "8b0a9e7cff9990314969b3b24d6f82845ebd6581",
+      "shortSha": "8b0a9e7",
+      "message": "Merge pull request #991",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8b0a9e7cff9990314969b3b24d6f82845ebd6581",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:45Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "0b4805a076645eb627f86bce87c6b6fd061a072e",
+      "shortSha": "0b4805a",
+      "message": "Merge pull request #958",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0b4805a076645eb627f86bce87c6b6fd061a072e",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "e09f44a7c8248abeff4b7b206c01de69a1652f2f",
+      "shortSha": "e09f44a",
+      "message": "Merge pull request #949",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e09f44a7c8248abeff4b7b206c01de69a1652f2f",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "e41744e8407f531cc504d18e39f0a539c557be7d",
+      "shortSha": "e41744e",
+      "message": "Merge pull request #938",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e41744e8407f531cc504d18e39f0a539c557be7d",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "dc6f72160a139ba6aaef99087dd86ec00ad55bb6",
+      "shortSha": "dc6f721",
+      "message": "Merge pull request #913",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/dc6f72160a139ba6aaef99087dd86ec00ad55bb6",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "4be33a33385047a75f296046433481bda3d821cb",
+      "shortSha": "4be33a3",
+      "message": "Merge pull request #912",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4be33a33385047a75f296046433481bda3d821cb",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "81b365337be15ca9be47ec7db7320b88308ccb69",
+      "shortSha": "81b3653",
+      "message": "Merge pull request #905",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/81b365337be15ca9be47ec7db7320b88308ccb69",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "e7e940c31a9c6f98c8c9579dd2ea9d7154f4f6fc",
+      "shortSha": "e7e940c",
+      "message": "Merge pull request #903",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e7e940c31a9c6f98c8c9579dd2ea9d7154f4f6fc",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "24848b85bf6dc878fb24fa8745e9b3c2f1154495",
+      "shortSha": "24848b8",
+      "message": "Merge pull request #902",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/24848b85bf6dc878fb24fa8745e9b3c2f1154495",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "a9567c189fda55493594b5b65bea2c8f0f3ec6b6",
+      "shortSha": "a9567c1",
+      "message": "Merge pull request #892",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/a9567c189fda55493594b5b65bea2c8f0f3ec6b6",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:43Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "188c3bb30239888760bb753856867df93e946ecd",
+      "shortSha": "188c3bb",
+      "message": "Merge pull request #865",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/188c3bb30239888760bb753856867df93e946ecd",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:43Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "4bad34f75f3faf9ec26e6f221e5fbd446f41e1cd",
+      "shortSha": "4bad34f",
+      "message": "Merge pull request #852",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4bad34f75f3faf9ec26e6f221e5fbd446f41e1cd",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:43Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "017f3f3c9b54d6d54c9b895afbc7495eb7437866",
+      "shortSha": "017f3f3",
+      "message": "Merge pull request #851",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/017f3f3c9b54d6d54c9b895afbc7495eb7437866",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:43Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "c3b4571ff57827c4b9dc566de5a3373e8a0dd404",
+      "shortSha": "c3b4571",
+      "message": "Merge pull request #816",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/c3b4571ff57827c4b9dc566de5a3373e8a0dd404",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:42Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "0e1e52cbb8c4d32efdda552ab4bfb4381fb04fd4",
+      "shortSha": "0e1e52c",
+      "message": "Merge pull request #803",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0e1e52cbb8c4d32efdda552ab4bfb4381fb04fd4",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:42Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "7ac8d7b69349117f5f44a5061e3f1fcfaab43ad7",
+      "shortSha": "7ac8d7b",
+      "message": "Merge pull request #801",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7ac8d7b69349117f5f44a5061e3f1fcfaab43ad7",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:41Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "c0fb0be151ee58fa373981d689722cfa32df919f",
+      "shortSha": "c0fb0be",
+      "message": "Merge pull request #797",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/c0fb0be151ee58fa373981d689722cfa32df919f",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:41Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "0bc2438ae079c1c50824c8ca208b0852ae5f9fa9",
+      "shortSha": "0bc2438",
+      "message": "Merge pull request #766",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0bc2438ae079c1c50824c8ca208b0852ae5f9fa9",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:41Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "540cd9674c6cc63321cce415f23cd45ff0f511d4",
+      "shortSha": "540cd96",
+      "message": "Merge pull request #740",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/540cd9674c6cc63321cce415f23cd45ff0f511d4",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:40Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "7de0eb1619971018a431a18b8204fce6ff92c594",
+      "shortSha": "7de0eb1",
+      "message": "Merge pull request #732",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7de0eb1619971018a431a18b8204fce6ff92c594",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:40Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "acb46aafb2605c95cb35813d854a538bd9cf3e0b",
+      "shortSha": "acb46aa",
+      "message": "Merge pull request #712",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/acb46aafb2605c95cb35813d854a538bd9cf3e0b",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:40Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "79fa2ae4471f0d7ebee53d3fe4c736651b1195bf",
+      "shortSha": "79fa2ae",
+      "message": "Merge pull request #703",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/79fa2ae4471f0d7ebee53d3fe4c736651b1195bf",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:40Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "e56b61d66675c6387ed870592dd416bde241fa0b",
+      "shortSha": "e56b61d",
+      "message": "Merge pull request #697",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e56b61d66675c6387ed870592dd416bde241fa0b",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:40Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "dc5b8db2895e01f1bf1952b1441e5fe9a3cf77b4",
+      "shortSha": "dc5b8db",
+      "message": "Merge pull request #686",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/dc5b8db2895e01f1bf1952b1441e5fe9a3cf77b4",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:40Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "7627be14f46238327e7478fda14597927e49b096",
+      "shortSha": "7627be1",
+      "message": "Merge pull request #669",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7627be14f46238327e7478fda14597927e49b096",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:39Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "0c027b0cfa3a897196e9f76c185b745b7a2c6ce5",
+      "shortSha": "0c027b0",
+      "message": "Merge pull request #656",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0c027b0cfa3a897196e9f76c185b745b7a2c6ce5",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:39Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "b0b2d7fc2ff0bba6f6ac2c9eeff10bb34f181154",
+      "shortSha": "b0b2d7f",
+      "message": "Merge pull request #654",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/b0b2d7fc2ff0bba6f6ac2c9eeff10bb34f181154",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:39Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "1d9b492fe8c46f117c0ad55e10124f9480e43da5",
+      "shortSha": "1d9b492",
+      "message": "Merge pull request #631",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/1d9b492fe8c46f117c0ad55e10124f9480e43da5",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:39Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "3297f1929e363c919773d68f0c99e045020a7f29",
+      "shortSha": "3297f19",
+      "message": "Merge pull request #558",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/3297f1929e363c919773d68f0c99e045020a7f29",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:38Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "f68597bb4f4790e746bc9aa60ba8c7c12ddab9aa",
+      "shortSha": "f68597b",
+      "message": "Merge pull request #541",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f68597bb4f4790e746bc9aa60ba8c7c12ddab9aa",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:38Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "dcc09b0cacd121503955b4a53f93fc81ce405045",
+      "shortSha": "dcc09b0",
+      "message": "Merge pull request #532",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/dcc09b0cacd121503955b4a53f93fc81ce405045",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:38Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "3a96d4de4c188cd818a2abed65bd637eae7ebaeb",
+      "shortSha": "3a96d4d",
+      "message": "Merge pull request #521",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/3a96d4de4c188cd818a2abed65bd637eae7ebaeb",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:37Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "8d9f6f3b682a0ef66a5728ac36814e7ae8463647",
+      "shortSha": "8d9f6f3",
+      "message": "Merge pull request #516",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8d9f6f3b682a0ef66a5728ac36814e7ae8463647",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:37Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "039c833a06cecea4d6b91671e3b107ac10007146",
+      "shortSha": "039c833",
+      "message": "Merge pull request #458",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/039c833a06cecea4d6b91671e3b107ac10007146",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:37Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "aa59a8215a113f92eb4572bf7ae084d06e042b1e",
+      "shortSha": "aa59a82",
+      "message": "Merge pull request #448",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/aa59a8215a113f92eb4572bf7ae084d06e042b1e",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:37Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "d57967488499cc8fb3f7953b31b6f38436de7267",
+      "shortSha": "d579674",
+      "message": "Merge pull request #423",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d57967488499cc8fb3f7953b31b6f38436de7267",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:36Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "d700a15493b5b21bc65eae9ec568e77d93ed201f",
+      "shortSha": "d700a15",
+      "message": "Merge pull request #394",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d700a15493b5b21bc65eae9ec568e77d93ed201f",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:36Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "59c0f9ee5d9133cabc8c6e050310f7bbfc3eb7d6",
+      "shortSha": "59c0f9e",
+      "message": "Merge pull request #390",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/59c0f9ee5d9133cabc8c6e050310f7bbfc3eb7d6",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:35Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "e6cf400886ee1414026c6cb227e29a0709ddc824",
+      "shortSha": "e6cf400",
+      "message": "Merge pull request #340",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e6cf400886ee1414026c6cb227e29a0709ddc824",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:35Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "da59eee54cba8ba2acf6b5cd02eafa1c3f66de53",
+      "shortSha": "da59eee",
+      "message": "Merge pull request #280",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/da59eee54cba8ba2acf6b5cd02eafa1c3f66de53",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:34Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "9e710ab588d1c58165391b8d24b1467f60b993dc",
+      "shortSha": "9e710ab",
+      "message": "Merge pull request #269",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/9e710ab588d1c58165391b8d24b1467f60b993dc",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:34Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "41c1805d3b560a5dd79e9e089646dcb9430dc74e",
+      "shortSha": "41c1805",
+      "message": "Merge pull request #257",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/41c1805d3b560a5dd79e9e089646dcb9430dc74e",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:33Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "17612c32fafc4d7ad305ad5eaace15409120459d",
+      "shortSha": "17612c3",
+      "message": "Merge pull request #243",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/17612c32fafc4d7ad305ad5eaace15409120459d",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:33Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "f757138fc7bb503105a909f39256bd924c77e00f",
+      "shortSha": "f757138",
+      "message": "Merge pull request #222",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f757138fc7bb503105a909f39256bd924c77e00f",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:33Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "78c9ec38abce2141e0fe7368efc3381d229f48dc",
+      "shortSha": "78c9ec3",
+      "message": "Merge pull request #181",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/78c9ec38abce2141e0fe7368efc3381d229f48dc",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:33Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "d9167f679fba8b7e563fa36a6f63a5206b7e942d",
+      "shortSha": "d9167f6",
+      "message": "Merge pull request #145",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d9167f679fba8b7e563fa36a6f63a5206b7e942d",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T19:09:32Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "225cba4e6b4c7cd3b6cc1d44daea3d4cdffeeb2a",
+      "shortSha": "225cba4",
+      "message": "perf(shadow): batch card.dirty in merge_under_writes and binary-search skip in land_card",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/225cba4e6b4c7cd3b6cc1d44daea3d4cdffeeb2a",
+      "author": "qlfu",
+      "date": "2026-11-28T18:59:27Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "32ecacfae73f40e13b2045e125c8bc4b9159419d",
+      "shortSha": "32ecacf",
+      "message": "Tests: the wave64 tests of #35 and #52 kept whole beside #43's",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/32ecacfae73f40e13b2045e125c8bc4b9159419d",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:56:40Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -2038,58 +2032,12 @@
       }
     },
     {
-      "sha": "9341f4316f0265786a95a6791a428f14d5695cb1",
-      "shortSha": "9341f43",
-      "message": "PLAY_FRAMEGEN.bat is PLAY_FRAMEGEN.cmd: the repository's file policy allows .cmd, not .bat",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/9341f4316f0265786a95a6791a428f14d5695cb1",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T09:52:13Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "3f60eeee0bd5ab2d7bcbd52c5d8a2d2c19c078d6",
-      "shortSha": "3f60eee",
-      "message": "Merge pull request #29 from Ahyildiz/fix/ambient-probe-garbage",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/3f60eeee0bd5ab2d7bcbd52c5d8a2d2c19c078d6",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T09:45:58Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "dc6dc870984ce2c002abdb5da66514de20350a4f",
-      "shortSha": "dc6dc87",
-      "message": "Merge pull request #28 from wike1701/fix/dynamic-slot-heap-identity",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/dc6dc870984ce2c002abdb5da66514de20350a4f",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T09:45:53Z",
+      "sha": "8c062df381d910de9980043ba5d1456b71f6eca4",
+      "shortSha": "8c062df",
+      "message": "gpu: write-back L0 HostList scratch buffers for V-Cache fills and zero-COM Chunk.gpu cache",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/8c062df381d910de9980043ba5d1456b71f6eca4",
+      "author": "EthanAndersonUSA",
+      "date": "2026-11-28T15:28:13Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -2097,55 +2045,22 @@
             "key": "memory",
             "label": "Memory management",
             "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
           }
         ],
         "fpsImpact": "unknown",
         "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
+        "stabilitySignal": "unknown",
         "risk": "review-required",
         "confidence": "low-to-medium"
       }
     },
     {
-      "sha": "7c04c6173520f8b83473b7c01db0b61e3c470536",
-      "shortSha": "7c04c61",
-      "message": "Merge pull request #24 from CuteBooty/fix/raw-view-clamp",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7c04c6173520f8b83473b7c01db0b61e3c470536",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T09:32:00Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "b98279b65e7f9f505a12007751d2cc6c43ea0b6d",
-      "shortSha": "b98279b",
-      "message": "Merge pull request #22 from Indy2l/perf/helper-priority",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/b98279b65e7f9f505a12007751d2cc6c43ea0b6d",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T09:31:55Z",
+      "sha": "041d0ee6b84a5e361f8969e3506264f2c93350b0",
+      "shortSha": "041d0ee",
+      "message": "gpu: parallelize send::take copies with scatter, lock-free Card::before OnceLock, and prelude/make_waiting fast paths",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/041d0ee6b84a5e361f8969e3506264f2c93350b0",
+      "author": "EthanAndersonUSA",
+      "date": "2026-11-28T18:42:44Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -2163,12 +2078,12 @@
       }
     },
     {
-      "sha": "1a94d3ad552960cdd620b61dde5fc2950cf59af7",
-      "shortSha": "1a94d3a",
-      "message": "Merge pull request #26 from CuteBooty/feat/skip-bink",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/1a94d3ad552960cdd620b61dde5fc2950cf59af7",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T09:31:50Z",
+      "sha": "4f60fbd8017f38875700a34ccf452b943e2c48da",
+      "shortSha": "4f60fbd",
+      "message": "Allow root bindings template in asset policy",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4f60fbd8017f38875700a34ccf452b943e2c48da",
+      "author": "nawnie",
+      "date": "2026-11-28T18:41:22Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -2186,58 +2101,12 @@
       }
     },
     {
-      "sha": "40219cee704912127307e0a6477125b79da5ed8d",
-      "shortSha": "40219ce",
-      "message": "Merge pull request #23 from CuteBooty/fix/bc7-rotation",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/40219cee704912127307e0a6477125b79da5ed8d",
-      "author": "trustno1-coder",
-      "date": "2026-11-27T09:31:46Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "826ba150c88816ed357029592a77720081b1d754",
-      "shortSha": "826ba15",
-      "message": "Ambient: drop violet probe garbage before the raise (purple blotch on lit paper)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/826ba150c88816ed357029592a77720081b1d754",
-      "author": "Ahyildiz",
-      "date": "2026-11-27T09:28:57Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "47747d62369a90bd708840622f13c7f55559a6f3",
-      "shortSha": "47747d6",
-      "message": "GPU: release dynamic descriptor slots only to the host heap that allocated them",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/47747d62369a90bd708840622f13c7f55559a6f3",
-      "author": "wike1701",
-      "date": "2026-11-26T21:50:48Z",
+      "sha": "79c5712d864093ca400eaeac1ffec972e7c77274",
+      "shortSha": "79c5712",
+      "message": "Keep depth buffer active in bounds test",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/79c5712d864093ca400eaeac1ffec972e7c77274",
+      "author": "nawnie",
+      "date": "2026-11-28T18:31:11Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -2245,11 +2114,6 @@
             "key": "memory",
             "label": "Memory management",
             "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-          },
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
           }
         ],
         "fpsImpact": "unknown",
@@ -2260,81 +2124,12 @@
       }
     },
     {
-      "sha": "80c70b719f2cd0c21d7acbb2b19caccc469b43ba",
-      "shortSha": "80c70b7",
-      "message": "perf(cores): run the submitting thread's helpers at its priority",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/80c70b719f2cd0c21d7acbb2b19caccc469b43ba",
-      "author": "Indy2l",
-      "date": "2026-11-27T08:43:47Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "unknown",
-            "label": "Unclassified",
-            "explanation": "No reliable rule matched this change; its performance impact is unknown."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "unknown",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "18a8dc2640530a0f30ea6a70373a22674c4e0c87",
-      "shortSha": "18a8dc2",
-      "message": "Merge pull request #21 from yualk/fix/embedded-dxbc-extent",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/18a8dc2640530a0f30ea6a70373a22674c4e0c87",
+      "sha": "6c8f918c9fa6ded40f165469e59548e3ca51349e",
+      "shortSha": "6c8f918",
+      "message": "Merge pull request #125",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/6c8f918c9fa6ded40f165469e59548e3ca51349e",
       "author": "trustno1-coder",
-      "date": "2026-11-27T08:25:18Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "b1369afb40017099471223ff61327c4550669a61",
-      "shortSha": "b1369af",
-      "message": "fix(cli): hash only the embedded DXBC container",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/b1369afb40017099471223ff61327c4550669a61",
-      "author": "yualk",
-      "date": "2026-11-27T08:15:56Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "e31f47406812c6e1afa57dbbde28ec7b6aff03d8",
-      "shortSha": "e31f474",
-      "message": "feat(hle): skip the title's Bink movies on request (VICTORY_SKIP_BINK, off by default)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/e31f47406812c6e1afa57dbbde28ec7b6aff03d8",
-      "author": "CuteBooty",
-      "date": "2026-11-27T06:15:46Z",
+      "date": "2026-11-28T18:22:18Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -2352,68 +2147,12 @@
       }
     },
     {
-      "sha": "aec85efb10777281b1f3dc586239d113640ed249",
-      "shortSha": "aec85ef",
-      "message": "fix(gpu): raw buffer views stay inside their buffer (VICTORY_RAW_VIEW_CLAMP, on; =0 restores)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/aec85efb10777281b1f3dc586239d113640ed249",
-      "author": "CuteBooty",
-      "date": "2026-11-27T06:08:20Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "memory",
-            "label": "Memory management",
-            "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-          },
-          {
-            "key": "descriptors",
-            "label": "GPU descriptors",
-            "explanation": "Potential effect on GPU resource binding and descriptor management."
-          },
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "6726920a8072fe720f908913248cf7407cae25b4",
-      "shortSha": "6726920",
-      "message": "fix(formats): BC7 rotation only in modes 4 and 5 (BCPack)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/6726920a8072fe720f908913248cf7407cae25b4",
-      "author": "fxceless",
-      "date": "2026-11-27T06:06:38Z",
-      "files": [],
-      "analysis": {
-        "categories": [
-          {
-            "key": "stability",
-            "label": "Stability",
-            "explanation": "May address a crash, synchronization issue or other failure."
-          }
-        ],
-        "fpsImpact": "unknown",
-        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-        "stabilitySignal": "review",
-        "risk": "review-required",
-        "confidence": "low-to-medium"
-      }
-    },
-    {
-      "sha": "c437b0594bde23780e15c24969258ad9d70bb7be",
-      "shortSha": "c437b05",
-      "message": "Merge pull request #20 from Blitzball996/feat/dualsense",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/c437b0594bde23780e15c24969258ad9d70bb7be",
+      "sha": "0f9dfc5b702a4fefcd0a5bb977b41f6cf019a434",
+      "shortSha": "0f9dfc5",
+      "message": "Merge pull request #94",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0f9dfc5b702a4fefcd0a5bb977b41f6cf019a434",
       "author": "trustno1-coder",
-      "date": "2026-11-27T07:00:31Z",
+      "date": "2026-11-28T18:22:00Z",
       "files": [],
       "analysis": {
         "categories": [
@@ -2431,19 +2170,19 @@
       }
     },
     {
-      "sha": "ad76e5052002ff27472f7468aa57905c19248121",
-      "shortSha": "ad76e50",
-      "message": "Local: extreme Series X mode (6), frame generation 4x on RTX 50 (GTA6_FRAMEGEN_X overrides)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/ad76e5052002ff27472f7468aa57905c19248121",
-      "author": "Blitzball996",
-      "date": "2026-11-27T06:47:16Z",
+      "sha": "f3a1bf5b831a37e142650e4f53f304777cf0f4b2",
+      "shortSha": "f3a1bf5",
+      "message": "Merge pull request #93",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f3a1bf5b831a37e142650e4f53f304777cf0f4b2",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:21:34Z",
       "files": [],
       "analysis": {
         "categories": [
           {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
           }
         ],
         "fpsImpact": "unknown",
@@ -2454,24 +2193,70 @@
       }
     },
     {
-      "sha": "9018b2c383ec923fb1d600a38467f90443560dca",
-      "shortSha": "9018b2c",
-      "message": "Local: one-click launcher (save backup, DLSS fetch, frame generation, tuned worker pools, extreme mode)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/9018b2c383ec923fb1d600a38467f90443560dca",
-      "author": "Blitzball996",
-      "date": "2026-11-27T06:43:53Z",
+      "sha": "ed998ea26a22868344ba6341e4adc63381323a45",
+      "shortSha": "ed998ea",
+      "message": "Merge pull request #52",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/ed998ea26a22868344ba6341e4adc63381323a45",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:20:49Z",
       "files": [],
       "analysis": {
         "categories": [
           {
-            "key": "memory",
-            "label": "Memory management",
-            "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "3870d51b5f82edbc7e93db9dbd809dbdd53aafab",
+      "shortSha": "3870d51",
+      "message": "Fix Clippy warnings in Windows builds",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/3870d51b5f82edbc7e93db9dbd809dbdd53aafab",
+      "author": "nawnie",
+      "date": "2026-11-28T18:20:44Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "d3d12",
+            "label": "Graphics runtime",
+            "explanation": "Potential effect on graphics runtime compatibility and startup."
           },
           {
-            "key": "upscaling",
-            "label": "Upscaling & frame generation",
-            "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
+            "key": "stability",
+            "label": "Stability",
+            "explanation": "May address a crash, synchronization issue or other failure."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "review",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "1aeb43e7f6d7c8bf8e74c65b9d9b1f1753a89402",
+      "shortSha": "1aeb43e",
+      "message": "Merge pull request #35",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/1aeb43e7f6d7c8bf8e74c65b9d9b1f1753a89402",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:20:42Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
           }
         ],
         "fpsImpact": "unknown",
@@ -2482,12 +2267,127 @@
       }
     },
     {
-      "sha": "025abd3dc8064dd196905af256df07842dcfd248",
-      "shortSha": "025abd3",
-      "message": "Input: PS5 pads (DualSense, DualSense Edge) read from HID, over USB or Bluetooth",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/025abd3dc8064dd196905af256df07842dcfd248",
-      "author": "Blitzball996",
-      "date": "2026-11-27T06:43:53Z",
+      "sha": "74c1824973832c9d6fc55301b8a66f0593937722",
+      "shortSha": "74c1824",
+      "message": "Merge pull request #132",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/74c1824973832c9d6fc55301b8a66f0593937722",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:12:20Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "17eaae2d20a6f4bbc942a7cd2eb51cfa2baae744",
+      "shortSha": "17eaae2",
+      "message": "Merge pull request #127",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/17eaae2d20a6f4bbc942a7cd2eb51cfa2baae744",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:12:20Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "0aed7eceab08f119402df1acf1fd38874d583990",
+      "shortSha": "0aed7ec",
+      "message": "Merge pull request #126",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0aed7eceab08f119402df1acf1fd38874d583990",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:12:20Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "42b243669977910f512f8d17cb7415f2749c5358",
+      "shortSha": "42b2436",
+      "message": "Merge pull request #124",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/42b243669977910f512f8d17cb7415f2749c5358",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:12:20Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "991887d1715d588841a8dd0be94f410b45e0e973",
+      "shortSha": "991887d",
+      "message": "Merge pull request #101",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/991887d1715d588841a8dd0be94f410b45e0e973",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:12:19Z",
+      "files": [],
+      "analysis": {
+        "categories": [
+          {
+            "key": "unknown",
+            "label": "Unclassified",
+            "explanation": "No reliable rule matched this change; its performance impact is unknown."
+          }
+        ],
+        "fpsImpact": "unknown",
+        "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+        "stabilitySignal": "unknown",
+        "risk": "review-required",
+        "confidence": "low-to-medium"
+      }
+    },
+    {
+      "sha": "2414bfadd4d7a2e367f09a31eb6382f486f7e72f",
+      "shortSha": "2414bfa",
+      "message": "Merge pull request #92",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/2414bfadd4d7a2e367f09a31eb6382f486f7e72f",
+      "author": "trustno1-coder",
+      "date": "2026-11-28T18:12:19Z",
       "files": [],
       "analysis": {
         "categories": [
