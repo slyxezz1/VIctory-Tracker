@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-11-27T22:56:00.619453+00:00",
+  "updatedAt": "2026-11-28T04:44:06.852150+00:00",
   "versions": [
+    {
+      "name": "v2026.11.28.01",
+      "sha": "63b902fe1720a5188ee79d94a88c8de0470f6349",
+      "url": "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/zipball/refs/tags/v2026.11.28.01"
+    },
+    {
+      "name": "v2026.11.27.10",
+      "sha": "8fc22547c81a0ae6e2e9d0669f776854016fb8a1",
+      "url": "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/zipball/refs/tags/v2026.11.27.10"
+    },
+    {
+      "name": "v2026.11.27.9",
+      "sha": "a4d05e7fd0af904130809c334a6008d62c24db6a",
+      "url": "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/zipball/refs/tags/v2026.11.27.9"
+    },
+    {
+      "name": "v2026.11.27.8",
+      "sha": "64d4931b3dd90305134512b805fc98f04119fb6e",
+      "url": "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/zipball/refs/tags/v2026.11.27.8"
+    },
     {
       "name": "v2026.11.27.7",
       "sha": "df2daafeb1b2170931cf7a6eddff6de254841d9c",
