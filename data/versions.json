@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-11-29T03:03:03.654981+00:00",
+  "updatedAt": "2026-11-29T11:51:01.589498+00:00",
   "versions": [
+    {
+      "name": "v2026.11.29.01",
+      "sha": "829188e969ffd2907e5867c5d9aca29bd91cb1b6",
+      "url": "https://api.github.com/repos/trustno1-coder/VIctory-NVIDIA/zipball/refs/tags/v2026.11.29.01"
+    },
     {
       "name": "v2026.11.28.03",
       "sha": "f4608f0c5d139e0da4f9a47ecfd4be833d264a39",
