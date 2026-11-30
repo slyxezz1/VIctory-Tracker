@@ -1,6 +1,317 @@
 {
-  "updatedAt": "2026-11-29T20:27:28.200255+00:00",
+  "updatedAt": "2026-11-30T02:43:38.691682+00:00",
   "analyses": [
+    {
+      "sha": "41adb55167fa778fcaa5dc36fa18a1fa8dacd657",
+      "shortSha": "41adb55",
+      "message": "Diagnostics build compiles again: the windows-cut line's MB helper, and timing() shadowed in submit",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/41adb55167fa778fcaa5dc36fa18a1fa8dacd657",
+      "categories": [
+        {
+          "key": "build",
+          "label": "Build & launch",
+          "explanation": "Potential effect on compilation, linking or launch behavior."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "d052b34d6b8373c5692cb44011c1647ce2a6d0b7",
+      "shortSha": "d052b34",
+      "message": "Merge pull request #2607 from nidea1/fix/remap-queue-cursor-and-compaction",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d052b34d6b8373c5692cb44011c1647ce2a6d0b7",
+      "categories": [
+        {
+          "key": "descriptors",
+          "label": "GPU descriptors",
+          "explanation": "Potential effect on GPU resource binding and descriptor management."
+        },
+        {
+          "key": "stability",
+          "label": "Stability",
+          "explanation": "May address a crash, synchronization issue or other failure."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "review",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "6511915cb6ac7e317574ee1bc8bfc88832bf1333",
+      "shortSha": "6511915",
+      "message": "Merge pull request #2116 from OGShotz/small-copy-zen2",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/6511915cb6ac7e317574ee1bc8bfc88832bf1333",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "c267dc88244dfed808e8150a78fb94d1c143b70d",
+      "shortSha": "c267dc8",
+      "message": "Merge pull request #2509 from wrq2007/perf/parallel-small-host-copies",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/c267dc88244dfed808e8150a78fb94d1c143b70d",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "1ae4ca895506f1e43e0ed941622673d25b57d60a",
+      "shortSha": "1ae4ca8",
+      "message": "Merge pull request #2530 from qlfu/pr/perf-shadow-refresh-hotpath",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/1ae4ca895506f1e43e0ed941622673d25b57d60a",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "d3035ad9c2be91daea7996836a9841d8f4e988c0",
+      "shortSha": "d3035ad",
+      "message": "Merge pull request #2604 from qlfu/pr/perf-single-pass-ask-once",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/d3035ad9c2be91daea7996836a9841d8f4e988c0",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "ad92b353b18147184f04e6c484f4751b611be17c",
+      "shortSha": "ad92b35",
+      "message": "Merge pull request #2795 from ghptc/fix/write-query-summary-20261129",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/ad92b353b18147184f04e6c484f4751b611be17c",
+      "categories": [
+        {
+          "key": "stability",
+          "label": "Stability",
+          "explanation": "May address a crash, synchronization issue or other failure."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "review",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "0f1328bef1688d6c856ea5f061ca96782f6089d3",
+      "shortSha": "0f1328b",
+      "message": "Merge pull request #2971 from Brazzo978/perf/coalesce-written-page-parts",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0f1328bef1688d6c856ea5f061ca96782f6089d3",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "f366c825cd5bf2c410027ecef2b9bd5fd9a1abb6",
+      "shortSha": "f366c82",
+      "message": "Merge pull request #2814 from Nosheboo/perf/fault-ask-spin-backoff",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f366c825cd5bf2c410027ecef2b9bd5fd9a1abb6",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "5b42f9986576d3b37cc869f1b06c765666874404",
+      "shortSha": "5b42f99",
+      "message": "Merge pull request #2834 from 101Leafy/nv/refused-ask",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/5b42f9986576d3b37cc869f1b06c765666874404",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "2a5b86ad7f24f273104262a6a0aae312577ad3fd",
+      "shortSha": "2a5b86a",
+      "message": "Merge pull request #2854 from ghptc/perf/split-write-watch-20261129",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/2a5b86ad7f24f273104262a6a0aae312577ad3fd",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "0ba02ea2efa46e37b09614a3e14d3d61c2f74801",
+      "shortSha": "0ba02ea",
+      "message": "Native size: monitors below 1440 lines or taller than 16:9 get 2560x1440 (start crash at +0x247af2d)",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0ba02ea2efa46e37b09614a3e14d3d61c2f74801",
+      "categories": [
+        {
+          "key": "stability",
+          "label": "Stability",
+          "explanation": "May address a crash, synchronization issue or other failure."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "review",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "32b386699ed2d171fd98cfe6db530d1f7779430c",
+      "shortSha": "32b3866",
+      "message": "Preload: a short used-pipeline list no longer skips the full warm-up (#3156)",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/32b386699ed2d171fd98cfe6db530d1f7779430c",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "716a0c99d4c616c0b5f9a1b8b068af58ddb85f03",
+      "shortSha": "716a0c9",
+      "message": "Game-requests workflow: catch a post that is only the game, its files or its exe",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/716a0c99d4c616c0b5f9a1b8b068af58ddb85f03",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "7995b81bdd18a6f04b3fbca68825009b2252add3",
+      "shortSha": "7995b81",
+      "message": "Game-requests workflow: catch \"do you have the main exe\", skip warnings and technical comments",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7995b81bdd18a6f04b3fbca68825009b2252add3",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "fbe3dc20521247298809e978abb05fe7b8cebe0f",
+      "shortSha": "fbe3dc2",
+      "message": "Game-requests workflow: delete requests instead of answering them",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/fbe3dc20521247298809e978abb05fe7b8cebe0f",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "f72cec7714aa6d6e274b761fb6fa40bfcf44243b",
+      "shortSha": "f72cec7",
+      "message": "XMem: keep 8 GiB of the title's window spare at start, give it back if the 6.5 GB heap is refused",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f72cec7714aa6d6e274b761fb6fa40bfcf44243b",
+      "categories": [
+        {
+          "key": "memory",
+          "label": "Memory management",
+          "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
     {
       "sha": "cec481f45e3529b1e933d31f6be1da218838b9d9",
       "shortSha": "cec481f",
@@ -29,6 +340,24 @@
           "key": "shaders",
           "label": "Shaders & translation",
           "explanation": "Potential effect on shader compilation, translation or execution."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "9780f5c4656850b6f6cf64e1f5f6d330cc544316",
+      "shortSha": "9780f5c",
+      "message": "GPU: coalesce written page parts into copy runs",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/9780f5c4656850b6f6cf64e1f5f6d330cc544316",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
         }
       ],
       "fpsImpact": "unknown",
@@ -97,6 +426,42 @@
       "confidence": "low-to-medium"
     },
     {
+      "sha": "3a9bb049c6d25eec00789f300a2f2b0c0e8782bd",
+      "shortSha": "3a9bb04",
+      "message": "Limit split write-watch probes to their merged page range",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/3a9bb049c6d25eec00789f300a2f2b0c0e8782bd",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "897b0f9240f87d2fd38c1fbe31707f18297b096c",
+      "shortSha": "897b0f9",
+      "message": "Write watch: a range the kernel refused is not asked again for 64 frames, or until the title is given memory over it (VICTORY_REFUSED_KEEP=0: every asking goes to the kernel)",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/897b0f9240f87d2fd38c1fbe31707f18297b096c",
+      "categories": [
+        {
+          "key": "memory",
+          "label": "Memory management",
+          "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
       "sha": "b214e00854d409004b6d7690ca44f098e4b54873",
       "shortSha": "b214e00",
       "message": "Descriptor slots: the plain next-fit scan is the default again",
@@ -119,6 +484,42 @@
       "shortSha": "4ffb47b",
       "message": "Render targets: aliasing off by default and depth twins made at once (block artifacts)",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4ffb47bbc5f3336841db87d93d63c1d62397f496",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "06ff01a67ada0cc291863bb43c834c602fef58d1",
+      "shortSha": "06ff01a",
+      "message": "Skip collecting write journal pages for texture refreshes",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/06ff01a67ada0cc291863bb43c834c602fef58d1",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "789d1ed03eba7cc650d1efb913809910d80a0b9f",
+      "shortSha": "789d1ed",
+      "message": "gpu(watch): replace QPC spin loop in opening fault wait with bounded fast spin and yield",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/789d1ed03eba7cc650d1efb913809910d80a0b9f",
       "categories": [
         {
           "key": "unknown",
@@ -175,11 +576,6 @@
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/1b4b6cd4e22fb462ea8ec979a390f49ef4c14d3a",
       "categories": [
         {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        },
-        {
           "key": "memory",
           "label": "Memory management",
           "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
@@ -219,6 +615,96 @@
           "key": "memory",
           "label": "Memory management",
           "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "5c604fec1e572dbb03a70f0153592b9d876231fa",
+      "shortSha": "5c604fe",
+      "message": "perf(watch): single-pass ask_once with hoisted OWNED/tell_watch and KEPT fast-path skips",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/5c604fec1e572dbb03a70f0153592b9d876231fa",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "2fe2d4cc1a02a69f858fdb7f51397b9b4c5b7c0d",
+      "shortSha": "2fe2d4c",
+      "message": "gpu: compact unpublished RemapQueue bursts and advance cursor on empty refreshes",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/2fe2d4cc1a02a69f858fdb7f51397b9b4c5b7c0d",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "abf4fe079bdf7b8896651248de6667170193b878",
+      "shortSha": "abf4fe0",
+      "message": "Parallelize many small submission-owned copy runs",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/abf4fe079bdf7b8896651248de6667170193b878",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "f37bf0997e124f940d38b7af5f76b5e09ac53b49",
+      "shortSha": "f37bf09",
+      "message": "perf(shadow): avoid redundant locks, wide_each allocs, and per-page dirty/counter churn in refresh hot path",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/f37bf0997e124f940d38b7af5f76b5e09ac53b49",
+      "categories": [
+        {
+          "key": "memory",
+          "label": "Memory management",
+          "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
+        }
+      ],
+      "fpsImpact": "unknown",
+      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
+      "stabilitySignal": "unknown",
+      "risk": "review-required",
+      "confidence": "low-to-medium"
+    },
+    {
+      "sha": "36c23d49dbdfe83d60b44a1076ebcd5bb948bd2e",
+      "shortSha": "36c23d4",
+      "message": "Safe copy: copies under 1 KiB by SSE2 moves inside the fault range (VICTORY_SMALL_COPY, 1024; 0: rep movsb as before)",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/36c23d49dbdfe83d60b44a1076ebcd5bb948bd2e",
+      "categories": [
+        {
+          "key": "unknown",
+          "label": "Unclassified",
+          "explanation": "No reliable rule matched this change; its performance impact is unknown."
         }
       ],
       "fpsImpact": "unknown",
@@ -273,11 +759,6 @@
           "key": "shaders",
           "label": "Shaders & translation",
           "explanation": "Potential effect on shader compilation, translation or execution."
-        },
-        {
-          "key": "memory",
-          "label": "Memory management",
-          "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
         }
       ],
       "fpsImpact": "unknown",
@@ -292,21 +773,6 @@
       "message": "Combine fix-ups: controller prompts, F1 descriptions, merge and test repairs",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/cb696070a6cb640e4e716b781a42d19d994488af",
       "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        },
-        {
-          "key": "memory",
-          "label": "Memory management",
-          "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-        },
-        {
-          "key": "descriptors",
-          "label": "GPU descriptors",
-          "explanation": "Potential effect on GPU resource binding and descriptor management."
-        },
         {
           "key": "stability",
           "label": "Stability",
@@ -347,31 +813,6 @@
           "key": "shaders",
           "label": "Shaders & translation",
           "explanation": "Potential effect on shader compilation, translation or execution."
-        },
-        {
-          "key": "memory",
-          "label": "Memory management",
-          "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-        },
-        {
-          "key": "descriptors",
-          "label": "GPU descriptors",
-          "explanation": "Potential effect on GPU resource binding and descriptor management."
-        },
-        {
-          "key": "upscaling",
-          "label": "Upscaling & frame generation",
-          "explanation": "Potential effect on upscaling or generated-frame compatibility and latency."
-        },
-        {
-          "key": "d3d12",
-          "label": "Graphics runtime",
-          "explanation": "Potential effect on graphics runtime compatibility and startup."
-        },
-        {
-          "key": "build",
-          "label": "Build & launch",
-          "explanation": "Potential effect on compilation, linking or launch behavior."
         }
       ],
       "fpsImpact": "unknown",
@@ -1362,492 +1803,6 @@
       "shortSha": "fe84676",
       "message": "Merge remote-tracking branch 'pr/1355' into wave-3",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/fe846763e7355350015d13bcc73a5c77283b9b0a",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "0d5b7de26fabb7afcc15f8b4b13d9c423e5b6f27",
-      "shortSha": "0d5b7de",
-      "message": "Merge remote-tracking branch 'pr/1345' into wave-3",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0d5b7de26fabb7afcc15f8b4b13d9c423e5b6f27",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "6835a678e397b6002e304705f53019ce22ff77fd",
-      "shortSha": "6835a67",
-      "message": "Merge remote-tracking branch 'pr/1335' into wave-3",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/6835a678e397b6002e304705f53019ce22ff77fd",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "b2b16e590b147145ff94e47981d68429fdd6dad1",
-      "shortSha": "b2b16e5",
-      "message": "Merge remote-tracking branch 'pr/1322' into wave-3",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/b2b16e590b147145ff94e47981d68429fdd6dad1",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "6de00a4d5b70b5988a0ddcccafdc157b99463756",
-      "shortSha": "6de00a4",
-      "message": "shadow: #1756's late card windows set Card's arena field (Arena::No), which main added after the PR's base",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/6de00a4d5b70b5988a0ddcccafdc157b99463756",
-      "categories": [
-        {
-          "key": "memory",
-          "label": "Memory management",
-          "explanation": "Potential effect on RAM, VRAM, allocations or resource lifetime."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "95702f825b8cecf78e37642a5ac34c55a0d84554",
-      "shortSha": "95702f8",
-      "message": "Merge remote-tracking branch 'pr/1618' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/95702f825b8cecf78e37642a5ac34c55a0d84554",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "685d33f68864a7f9f2052b2f2030d27ecabc09fd",
-      "shortSha": "685d33f",
-      "message": "Merge remote-tracking branch 'pr/1617' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/685d33f68864a7f9f2052b2f2030d27ecabc09fd",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "461a0fd8fdf30330f582ba0e1474ab4d159f24b3",
-      "shortSha": "461a0fd",
-      "message": "Merge remote-tracking branch 'pr/1757' into wave-5",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/461a0fd8fdf30330f582ba0e1474ab4d159f24b3",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "0b06b99bcf5f1899ff32878ec4ee35df2e591bbb",
-      "shortSha": "0b06b99",
-      "message": "copystat: COUNTERS 80 -> 128, as the counters of #1722, #1723 and #1756 took enum C to 81 (an index past the bank panics in a diagnostics build)",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/0b06b99bcf5f1899ff32878ec4ee35df2e591bbb",
-      "categories": [
-        {
-          "key": "stability",
-          "label": "Stability",
-          "explanation": "May address a crash, synchronization issue or other failure."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "review",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "2a24283d4d6301830fec863cafece99d5a001b8e",
-      "shortSha": "2a24283",
-      "message": "Merge remote-tracking branch 'pr/1756' into wave-5",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/2a24283d4d6301830fec863cafece99d5a001b8e",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "20bd5dcbce1ac8002059eb965ee64f366ec78154",
-      "shortSha": "20bd5dc",
-      "message": "Merge remote-tracking branch 'pr/1616' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/20bd5dcbce1ac8002059eb965ee64f366ec78154",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "5fb3564a2e7a4600816c3e5fd3aa6deffb1d3800",
-      "shortSha": "5fb3564",
-      "message": "Merge remote-tracking branch 'pr/1615' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/5fb3564a2e7a4600816c3e5fd3aa6deffb1d3800",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "404b1e93a5fb7d85f3e147823edd7ee7f69e94f2",
-      "shortSha": "404b1e9",
-      "message": "Merge remote-tracking branch 'pr/1614' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/404b1e93a5fb7d85f3e147823edd7ee7f69e94f2",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "40693d2aee1f959e1db4303aa51d03e23c240907",
-      "shortSha": "40693d2",
-      "message": "Merge remote-tracking branch 'pr/1755' into wave-5",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/40693d2aee1f959e1db4303aa51d03e23c240907",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "bb42d7a2ae59c74ab90966312c30e4440f8ac261",
-      "shortSha": "bb42d7a",
-      "message": "gameinput: the stand-in pad's key reading is f32, for the driver's seat triggers",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/bb42d7a2ae59c74ab90966312c30e4440f8ac261",
-      "categories": [
-        {
-          "key": "unknown",
-          "label": "Unclassified",
-          "explanation": "No reliable rule matched this change; its performance impact is unknown."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "4803bd24cb48d1535f1e61d95643318f4bb4c3c4",
-      "shortSha": "4803bd2",
-      "message": "Merge remote-tracking branch 'pr/1753' into wave-5",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4803bd24cb48d1535f1e61d95643318f4bb4c3c4",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "08d0d6facd767491ce8645dfe14cd1b3705bc920",
-      "shortSha": "08d0d6f",
-      "message": "Merge remote-tracking branch 'pr/1610' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/08d0d6facd767491ce8645dfe14cd1b3705bc920",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "a06751bf3896e662495d832e7eaf2497c273d51d",
-      "shortSha": "a06751b",
-      "message": "Merge remote-tracking branch 'pr/1609' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/a06751bf3896e662495d832e7eaf2497c273d51d",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "78c71e5cccbf2b22e450f23538118fa7e50d59c9",
-      "shortSha": "78c71e5",
-      "message": "Merge remote-tracking branch 'pr/1607' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/78c71e5cccbf2b22e450f23538118fa7e50d59c9",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "50c0512cf45d59a65b09714c4c240443436ac334",
-      "shortSha": "50c0512",
-      "message": "Merge remote-tracking branch 'pr/1750' into wave-5",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/50c0512cf45d59a65b09714c4c240443436ac334",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "b8ed59d0e03f5a1e0436d3c56b5bb70bee5d08b5",
-      "shortSha": "b8ed59d",
-      "message": "Merge remote-tracking branch 'pr/1749' into wave-5",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/b8ed59d0e03f5a1e0436d3c56b5bb70bee5d08b5",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "7d80f997a0c3d8c2120cc868b14f699c3e04c8bd",
-      "shortSha": "7d80f99",
-      "message": "Merge remote-tracking branch 'pr/1606' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/7d80f997a0c3d8c2120cc868b14f699c3e04c8bd",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "657a95ee434e6f8a6463411f0d341c150e60441c",
-      "shortSha": "657a95e",
-      "message": "Merge remote-tracking branch 'pr/1602' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/657a95ee434e6f8a6463411f0d341c150e60441c",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "06585a0e86e2f24a760d573196cbd2ffe669e278",
-      "shortSha": "06585a0",
-      "message": "Merge remote-tracking branch 'pr/1601' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/06585a0e86e2f24a760d573196cbd2ffe669e278",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "02b00e4713922ab803d2ac66be437972d4655056",
-      "shortSha": "02b00e4",
-      "message": "Merge remote-tracking branch 'pr/1748' into wave-5",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/02b00e4713922ab803d2ac66be437972d4655056",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "a7bed2cd5cff325fd97054563729f880a7b24866",
-      "shortSha": "a7bed2c",
-      "message": "Merge remote-tracking branch 'pr/1598' into wave-4",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/a7bed2cd5cff325fd97054563729f880a7b24866",
-      "categories": [
-        {
-          "key": "shaders",
-          "label": "Shaders & translation",
-          "explanation": "Potential effect on shader compilation, translation or execution."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "95e65e6f74266dc174b85d4da32f90075c8ebb2b",
-      "shortSha": "95e65e6",
-      "message": "queue: release_at_present reads the (address, line) pairs of #1597's WAITING",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/95e65e6f74266dc174b85d4da32f90075c8ebb2b",
-      "categories": [
-        {
-          "key": "unknown",
-          "label": "Unclassified",
-          "explanation": "No reliable rule matched this change; its performance impact is unknown."
-        }
-      ],
-      "fpsImpact": "unknown",
-      "fpsNote": "No FPS gain is inferred from source changes alone. Comparable benchmarks are required.",
-      "stabilitySignal": "unknown",
-      "risk": "review-required",
-      "confidence": "low-to-medium"
-    },
-    {
-      "sha": "4baeb43ed184a54fe5260b80cf82899c0043ec97",
-      "shortSha": "4baeb43",
-      "message": "Merge remote-tracking branch 'pr/1747' into wave-5",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/commit/4baeb43ed184a54fe5260b80cf82899c0043ec97",
       "categories": [
         {
           "key": "shaders",
